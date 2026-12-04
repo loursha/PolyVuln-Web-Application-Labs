@@ -37,6 +37,7 @@
 | Fête de Cadre | PHP · MySQL | Lourdhu Raj Periyanayagam S |
 | Little Cubs Toy Shop | Python · Flask | Lourdhu Raj Periyanayagam S |
 | Northwind HR Portal | Python · Flask | Lourdhu Raj Periyanayagam S |
+| PolyVuln Bank | PHP · MySQL | Lourdhu Raj Periyanayagam S |
 | Petal and Stem | Node.js · MySQL | Lourdhu Raj Periyanayagam S |
 | StrideStyle Footwear Shop | React · Node.js | Lourdhu Raj Periyanayagam S |
 | Student Portal | Python · Flask | Lourdhu Raj Periyanayagam S |
