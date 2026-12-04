@@ -40,6 +40,8 @@
 | Petal and Stem | Node.js · MySQL | Lourdhu Raj Periyanayagam S |
 | StrideStyle Footwear Shop | React · Node.js | Lourdhu Raj Periyanayagam S |
 | Student Portal | Python · Flask | Lourdhu Raj Periyanayagam S |
+| Tiny Steps Playschool | React · Node.js | Lourdhu Raj Periyanayagam S |
+| Wayfare Cabs | React · Node.js | Lourdhu Raj Periyanayagam S |
 | Wick and Wax Candle Shop | Python · Flask | Lourdhu Raj Periyanayagam S |
 
 ---
