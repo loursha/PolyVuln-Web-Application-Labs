@@ -1,0 +1,37 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: wayfare-db
+    restart: unless-stopped
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD}
+      MYSQL_DATABASE: wayfare
+      MYSQL_USER: wayfare
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+      - wayfare-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-p${DB_PASSWORD}"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  app:
+    build: .
+    image: polyvuln/wayfare-cabs:1.0
+    container_name: wayfare-app
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file: .env
+    environment:
+      DB_HOST: db
+    ports:
+      - "${APP_PORT:-8080}:8080"
+      - "${HTTPS_PORT:-443}:443"
+
+volumes:
+  wayfare-data:

@@ -1,0 +1,500 @@
+2026-11-10T06:00:00.413Z INFO  [http] 10.20.4.55 GET /api/account/profile 200 34ms
+2026-11-10T06:01:00.254Z INFO  [http] 10.20.4.74 GET /api/children 200 54ms
+2026-11-10T06:02:00.543Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-10T06:03:00.960Z INFO  [auth] login ok user=karthik.s@gmail.com sid=d6bc64e5a22fac180d6b2e6e1b465e551305fd2d2490ca4c
+2026-11-10T06:04:00.205Z WARN  [auth] login failed user=deepa.m@gmail.com reason=bad_password
+2026-11-10T06:05:00.655Z INFO  [http] 10.20.4.149 GET /api/auth/me 200 56ms
+2026-11-10T06:06:00.844Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-10T06:07:00.963Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-10T06:08:00.134Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-10T06:09:00.622Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-10T06:10:00.098Z INFO  [http] 10.20.4.54 GET /api/auth/me 200 27ms
+2026-11-10T06:11:00.419Z INFO  [http] 10.20.4.153 GET /api/fees 200 45ms
+2026-11-10T06:12:00.789Z INFO  [http] 10.20.4.75 GET /api/fees 200 20ms
+2026-11-10T06:13:00.878Z INFO  [fee] payment received child_id=2 amount=8500.00 receipt=TS-REC-1033
+2026-11-10T06:14:00.294Z INFO  [http] 10.20.4.96 GET /api/children 200 32ms
+2026-11-10T06:15:00.386Z INFO  [http] 10.20.4.108 GET /api/teachers 200 58ms
+2026-11-10T06:16:00.833Z INFO  [http] 10.20.4.56 GET /api/children 200 9ms
+2026-11-10T06:17:00.945Z INFO  [http] 10.20.4.123 GET /api/teachers 200 34ms
+2026-11-10T06:18:00.318Z INFO  [fee] payment received child_id=2 amount=10500.00 receipt=TS-REC-1007
+2026-11-10T06:19:00.895Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-10T06:20:00.223Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-10T06:21:00.392Z INFO  [http] 10.20.4.122 GET /api/children 200 58ms
+2026-11-10T06:22:00.986Z WARN  [auth] login failed user=deepa.m@gmail.com reason=bad_password
+2026-11-10T06:23:00.515Z INFO  [http] 10.20.4.92 GET /gallery/art-day.svg 200 66ms
+2026-11-10T06:24:00.546Z INFO  [http] 10.20.4.120 GET /api/auth/me 200 42ms
+2026-11-10T06:25:00.419Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-10T06:26:00.163Z INFO  [http] 10.20.4.183 GET /gallery/art-day.svg 200 82ms
+2026-11-10T06:27:00.883Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-10T06:28:00.731Z INFO  [http] 10.20.4.96 GET /api/teachers 200 30ms
+2026-11-10T06:29:00.353Z INFO  [http] 10.20.4.187 GET /api/auth/me 200 42ms
+2026-11-10T06:30:00.987Z INFO  [fee] payment received child_id=6 amount=9500.00 receipt=TS-REC-1041
+2026-11-10T06:31:00.267Z INFO  [auth] login ok user=karthik.s@gmail.com sid=dbc036095e68de96039211d9b963cc58ea44ecd5b868ec5f
+2026-11-10T06:32:00.586Z WARN  [auth] login failed user=arjun.p@gmail.com reason=bad_password
+2026-11-10T06:33:00.680Z INFO  [http] 10.20.4.146 GET /api/children 200 35ms
+2026-11-10T06:34:00.470Z INFO  [http] 10.20.4.94 GET /api/children 200 68ms
+2026-11-10T06:35:00.073Z INFO  [http] 10.20.4.11 GET /gallery/art-day.svg 200 77ms
+2026-11-10T06:36:00.696Z INFO  [http] 10.20.4.13 GET /gallery/art-day.svg 200 79ms
+2026-11-10T06:37:00.326Z INFO  [http] 10.20.4.44 GET /api/fees 200 80ms
+2026-11-10T06:38:00.942Z INFO  [http] 10.20.4.22 GET /api/children 200 48ms
+2026-11-10T06:39:00.523Z INFO  [http] 10.20.4.50 GET /api/auth/me 200 61ms
+2026-11-10T06:40:00.058Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-10T06:41:00.235Z INFO  [fee] payment received child_id=1 amount=11000.00 receipt=TS-REC-1011
+2026-11-10T06:42:00.279Z INFO  [http] 10.20.4.28 GET /api/auth/me 200 76ms
+2026-11-10T06:43:00.940Z INFO  [http] 10.20.4.54 GET /api/account/profile 200 50ms
+2026-11-10T06:44:00.668Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-10T06:45:00.083Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-10T06:46:00.742Z INFO  [http] 10.20.4.48 GET /api/fees 200 74ms
+2026-11-10T06:47:00.088Z INFO  [http] 10.20.4.175 GET /api/account/profile 200 53ms
+2026-11-10T06:48:00.170Z INFO  [http] 10.20.4.69 GET /gallery/art-day.svg 200 83ms
+2026-11-10T06:49:00.622Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-10T06:50:00.348Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-10T06:51:00.828Z INFO  [auth] login ok user=karthik.s@gmail.com sid=9534f07c37e255eb8a1c095409993fd21b5aaa1c87409cd7
+2026-11-10T06:52:00.178Z INFO  [http] 10.20.4.64 GET /api/children 200 35ms
+2026-11-10T06:53:00.663Z INFO  [http] 10.20.4.34 GET /api/account/profile 200 60ms
+2026-11-10T06:54:00.004Z INFO  [auth] login ok user=deepa.m@gmail.com sid=6459185d401ce257ad4f2b57f63d654f75852777dc278aaf
+2026-11-10T06:55:00.193Z INFO  [http] 10.20.4.17 GET /gallery/art-day.svg 200 9ms
+2026-11-10T06:56:00.447Z INFO  [http] 10.20.4.22 GET /api/fees 200 89ms
+2026-11-10T06:57:00.299Z INFO  [http] 10.20.4.75 GET /gallery/art-day.svg 200 6ms
+2026-11-10T06:58:00.591Z INFO  [http] 10.20.4.195 GET /api/fees 200 51ms
+2026-11-10T06:59:00.116Z INFO  [http] 10.20.4.46 GET /api/teachers 200 44ms
+2026-11-10T07:00:00.543Z INFO  [http] 10.20.4.24 GET /api/teachers 200 8ms
+2026-11-10T07:01:00.363Z INFO  [http] 10.20.4.30 GET /api/account/profile 200 53ms
+2026-11-10T07:02:00.018Z INFO  [http] 10.20.4.106 GET /api/auth/me 200 36ms
+2026-11-10T07:03:00.551Z INFO  [http] 10.20.4.15 GET /api/children 200 8ms
+2026-11-10T07:04:00.180Z INFO  [http] 10.20.4.168 GET /api/auth/me 200 37ms
+2026-11-10T07:05:00.778Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-10T07:06:00.000Z INFO  [http] 10.20.4.121 GET /gallery/art-day.svg 200 15ms
+2026-11-10T07:07:00.708Z INFO  [fee] payment received child_id=6 amount=10500.00 receipt=TS-REC-1032
+2026-11-10T07:08:00.433Z INFO  [auth] login ok user=arjun.p@gmail.com sid=8ab3872178a38976ee082c309feda739c628efa20124d6d0
+2026-11-10T07:09:00.020Z INFO  [http] 10.20.4.65 GET /api/auth/me 200 31ms
+2026-11-10T07:10:00.683Z INFO  [auth] login ok user=deepa.m@gmail.com sid=0d95495d395dc32898583128fc49f69e885e946a47b27d40
+2026-11-10T07:11:00.345Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-10T07:12:00.594Z INFO  [fee] payment received child_id=1 amount=11000.00 receipt=TS-REC-1006
+2026-11-10T07:13:00.435Z INFO  [http] 10.20.4.11 GET /api/children 200 29ms
+2026-11-10T07:14:00.890Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-10T07:15:00.305Z INFO  [http] 10.20.4.197 GET /api/fees 200 38ms
+2026-11-10T07:16:00.725Z INFO  [http] 10.20.4.183 GET /api/account/profile 200 87ms
+2026-11-10T07:17:00.194Z INFO  [http] 10.20.4.92 GET /api/children 200 8ms
+2026-11-10T07:18:00.988Z INFO  [fee] payment received child_id=3 amount=11000.00 receipt=TS-REC-1022
+2026-11-10T07:19:00.516Z INFO  [http] 10.20.4.74 GET /gallery/art-day.svg 200 66ms
+2026-11-11T07:20:00.555Z INFO  [auth] login ok user=karthik.s@gmail.com sid=b41a76df5b5900b44d12a9b5a391ad65152fcdcbc836b428
+2026-11-11T07:21:00.697Z INFO  [http] 10.20.4.104 GET /api/children 200 54ms
+2026-11-11T07:22:00.320Z INFO  [auth] login ok user=nithya.k@gmail.com sid=398d44490847d489dc2b0f7f2f9714e2b4b12060e6ef0617
+2026-11-11T07:23:00.159Z INFO  [sms] sent attendance alert to +919003344556
+2026-11-11T07:24:00.188Z WARN  [auth] login failed user=nithya.k@gmail.com reason=bad_password
+2026-11-11T07:25:00.468Z INFO  [http] 10.20.4.15 GET /api/account/profile 200 9ms
+2026-11-11T07:26:00.308Z INFO  [http] 10.20.4.185 GET /api/children 200 36ms
+2026-11-11T07:27:00.583Z INFO  [http] 10.20.4.137 GET /api/auth/me 200 22ms
+2026-11-11T07:28:00.291Z INFO  [auth] login ok user=karthik.s@gmail.com sid=1ab6d858f2cd89f05087505798acbc58b504ee8fa5a41c4e
+2026-11-11T07:29:00.217Z INFO  [http] 10.20.4.111 GET /gallery/art-day.svg 200 47ms
+2026-11-11T07:30:00.791Z INFO  [http] 10.20.4.94 GET /api/auth/me 200 32ms
+2026-11-11T07:31:00.720Z INFO  [http] 10.20.4.170 GET /api/fees 200 36ms
+2026-11-11T07:32:00.813Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-11T07:33:00.995Z INFO  [http] 10.20.4.68 GET /api/teachers 200 48ms
+2026-11-11T07:34:00.082Z INFO  [http] 10.20.4.24 GET /gallery/art-day.svg 200 16ms
+2026-11-11T07:35:00.645Z INFO  [http] 10.20.4.196 GET /api/fees 200 38ms
+2026-11-11T07:36:00.448Z INFO  [http] 10.20.4.56 GET /api/children 200 88ms
+2026-11-11T07:37:00.569Z INFO  [sms] sent attendance alert to +919003344556
+2026-11-11T07:38:00.610Z WARN  [auth] login failed user=arjun.p@gmail.com reason=bad_password
+2026-11-11T07:39:00.326Z INFO  [http] 10.20.4.169 GET /api/fees 200 23ms
+2026-11-11T07:40:00.492Z INFO  [auth] login ok user=karthik.s@gmail.com sid=fee5ef9ee3f1e63bf0cda1643d03464780b1161676605e8f
+2026-11-11T07:41:00.360Z INFO  [fee] payment received child_id=3 amount=10500.00 receipt=TS-REC-1016
+2026-11-11T07:42:00.299Z INFO  [http] 10.20.4.36 GET /api/teachers 200 26ms
+2026-11-11T07:43:00.595Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-11T07:44:00.817Z WARN  [auth] login failed user=meera.r@yahoo.in reason=bad_password
+2026-11-11T07:45:00.790Z INFO  [fee] payment received child_id=3 amount=10500.00 receipt=TS-REC-1012
+2026-11-11T07:46:00.724Z INFO  [auth] login ok user=meera.r@yahoo.in sid=9ff0f082a30db05bbba8a8c57922f2263bca77148c50aa6c
+2026-11-11T07:47:00.275Z INFO  [http] 10.20.4.53 GET /api/fees 200 79ms
+2026-11-11T07:48:00.802Z WARN  [auth] login failed user=deepa.m@gmail.com reason=bad_password
+2026-11-11T07:49:00.672Z INFO  [http] 10.20.4.88 GET /api/children 200 50ms
+2026-11-11T07:50:00.480Z INFO  [http] 10.20.4.83 GET /api/fees 200 88ms
+2026-11-11T07:51:00.362Z INFO  [auth] login ok user=karthik.s@gmail.com sid=a7178d32506afcb476de8d6e7916ae6315168d0225072322
+2026-11-11T07:52:00.080Z INFO  [http] 10.20.4.105 GET /api/auth/me 200 52ms
+2026-11-11T07:53:00.178Z INFO  [http] 10.20.4.22 GET /api/account/profile 200 59ms
+2026-11-11T07:54:00.184Z INFO  [http] 10.20.4.128 GET /api/account/profile 200 46ms
+2026-11-11T07:55:00.945Z INFO  [http] 10.20.4.186 GET /api/fees 200 44ms
+2026-11-11T07:56:00.675Z INFO  [fee] payment received child_id=5 amount=8500.00 receipt=TS-REC-1041
+2026-11-11T07:57:00.221Z INFO  [auth] login ok user=deepa.m@gmail.com sid=a7e38d6315f35645d282760ee88e4ebf73422574d909c5b1
+2026-11-11T07:58:00.073Z INFO  [auth] login ok user=nithya.k@gmail.com sid=8b44fbe5ab768873f4f88e5690e80b0c4824c5b6403f3d9c
+2026-11-11T07:59:00.795Z INFO  [auth] login ok user=nithya.k@gmail.com sid=f02eb7ba30357967f196ce815622c5d46d9322af4722c79f
+2026-11-11T08:00:00.203Z WARN  [auth] login failed user=meera.r@yahoo.in reason=bad_password
+2026-11-11T08:01:00.600Z INFO  [http] 10.20.4.164 GET /api/account/profile 200 46ms
+2026-11-11T08:02:00.749Z INFO  [http] 10.20.4.200 GET /api/fees 200 34ms
+2026-11-11T08:03:00.145Z INFO  [http] 10.20.4.74 GET /api/teachers 200 52ms
+2026-11-11T08:04:00.711Z INFO  [http] 10.20.4.168 GET /api/children 200 70ms
+2026-11-11T08:05:00.047Z INFO  [http] 10.20.4.183 GET /api/account/profile 200 73ms
+2026-11-11T08:06:00.021Z INFO  [http] 10.20.4.146 GET /api/teachers 200 12ms
+2026-11-11T08:07:00.690Z INFO  [http] 10.20.4.123 GET /api/children 200 80ms
+2026-11-11T08:08:00.884Z INFO  [auth] login ok user=arjun.p@gmail.com sid=06727c547acb2f16dc40aa68b37f9ebc5021a9e11f559ca1
+2026-11-11T08:09:00.197Z INFO  [auth] login ok user=nithya.k@gmail.com sid=fc162f465fa3f3e414c77844088bf6ce93f1b74a004d0adc
+2026-11-11T08:10:00.736Z WARN  [auth] login failed user=meera.r@yahoo.in reason=bad_password
+2026-11-11T08:11:00.890Z INFO  [http] 10.20.4.27 GET /gallery/art-day.svg 200 49ms
+2026-11-11T08:12:00.591Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-11T08:13:00.780Z INFO  [http] 10.20.4.149 GET /api/children 200 50ms
+2026-11-11T08:14:00.410Z INFO  [http] 10.20.4.84 GET /gallery/art-day.svg 200 37ms
+2026-11-11T08:15:00.151Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-11T08:16:00.672Z INFO  [http] 10.20.4.146 GET /api/children 200 15ms
+2026-11-11T08:17:00.629Z WARN  [auth] login failed user=nithya.k@gmail.com reason=bad_password
+2026-11-11T08:18:00.108Z INFO  [http] 10.20.4.128 GET /api/children 200 33ms
+2026-11-11T08:19:00.158Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-11T08:20:00.703Z INFO  [http] 10.20.4.76 GET /api/account/profile 200 60ms
+2026-11-11T08:21:00.073Z INFO  [http] 10.20.4.135 GET /api/account/profile 200 28ms
+2026-11-11T08:22:00.352Z INFO  [auth] login ok user=nithya.k@gmail.com sid=8f305127be6ce56fa9e301ac87992412aa657d56110a0de8
+2026-11-11T08:23:00.727Z INFO  [http] 10.20.4.67 GET /api/account/profile 200 58ms
+2026-11-11T08:24:00.253Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-11T08:25:00.919Z INFO  [auth] login ok user=deepa.m@gmail.com sid=a10221c5727bed48c6e9ce8bf7f4b6d8e999b68593919d6e
+2026-11-11T08:26:00.888Z INFO  [fee] payment received child_id=1 amount=11000.00 receipt=TS-REC-1012
+2026-11-11T08:27:00.400Z INFO  [http] 10.20.4.162 GET /api/teachers 200 63ms
+2026-11-11T08:28:00.237Z INFO  [http] 10.20.4.136 GET /api/account/profile 200 79ms
+2026-11-11T08:29:00.556Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-11T08:30:00.035Z INFO  [http] 10.20.4.135 GET /api/auth/me 200 71ms
+2026-11-11T08:31:00.237Z INFO  [auth] login ok user=karthik.s@gmail.com sid=8ac333e566046b4950ba8326b9c6a9c82c3a0f3b45deb2c5
+2026-11-11T08:32:00.492Z INFO  [http] 10.20.4.125 GET /api/auth/me 200 83ms
+2026-11-11T08:33:00.776Z INFO  [sms] sent attendance alert to +919003344556
+2026-11-11T08:34:00.192Z INFO  [auth] login ok user=meera.r@yahoo.in sid=334f95ec30910201dc9ac34e3de641f08121c51c2a67b838
+2026-11-11T08:35:00.727Z INFO  [http] 10.20.4.181 GET /api/auth/me 200 22ms
+2026-11-11T08:36:00.366Z INFO  [auth] login ok user=deepa.m@gmail.com sid=ef5e331c852ec6ba0597c113a014b995b234c8668f044d9a
+2026-11-11T08:37:00.027Z INFO  [http] 10.20.4.54 GET /gallery/art-day.svg 200 73ms
+2026-11-11T08:38:00.385Z INFO  [http] 10.20.4.39 GET /api/fees 200 22ms
+2026-11-11T08:39:00.300Z INFO  [http] 10.20.4.142 GET /api/teachers 200 78ms
+2026-11-12T08:40:00.703Z INFO  [http] 10.20.4.112 GET /api/auth/me 200 5ms
+2026-11-12T08:41:00.111Z INFO  [http] 10.20.4.183 GET /gallery/art-day.svg 200 35ms
+2026-11-12T08:42:00.615Z INFO  [http] 10.20.4.132 GET /api/account/profile 200 69ms
+2026-11-12T08:43:00.928Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-12T08:44:00.516Z INFO  [fee] payment received child_id=7 amount=10500.00 receipt=TS-REC-1014
+2026-11-12T08:45:00.719Z INFO  [fee] payment received child_id=1 amount=9500.00 receipt=TS-REC-1003
+2026-11-12T08:46:00.519Z INFO  [http] 10.20.4.196 GET /api/auth/me 200 31ms
+2026-11-12T08:47:00.256Z INFO  [http] 10.20.4.65 GET /api/teachers 200 12ms
+2026-11-12T08:48:00.791Z INFO  [auth] login ok user=karthik.s@gmail.com sid=d36fb7dbd74409f837807c72e6e437e2c6bbe325aa0eea7d
+2026-11-12T08:49:00.878Z INFO  [http] 10.20.4.108 GET /api/teachers 200 19ms
+2026-11-12T08:50:00.281Z INFO  [fee] payment received child_id=1 amount=9500.00 receipt=TS-REC-1005
+2026-11-12T08:51:00.067Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-12T08:52:00.331Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-12T08:53:00.883Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-12T08:54:00.351Z INFO  [http] 10.20.4.72 GET /api/account/profile 200 35ms
+2026-11-12T08:55:00.012Z INFO  [http] 10.20.4.163 GET /api/teachers 200 89ms
+2026-11-12T08:56:00.421Z INFO  [http] 10.20.4.130 GET /gallery/art-day.svg 200 78ms
+2026-11-12T08:57:00.195Z INFO  [http] 10.20.4.179 GET /gallery/art-day.svg 200 87ms
+2026-11-12T08:58:00.295Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-12T08:59:00.828Z INFO  [http] 10.20.4.124 GET /api/teachers 200 78ms
+2026-11-12T09:00:00.833Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-12T09:01:00.017Z INFO  [auth] login ok user=arjun.p@gmail.com sid=c09b1de68da059bcc46df2ade5bbf5141a7c392b8218488e
+2026-11-12T09:02:00.120Z INFO  [http] 10.20.4.86 GET /api/account/profile 200 32ms
+2026-11-12T09:03:00.404Z INFO  [http] 10.20.4.188 GET /api/fees 200 89ms
+2026-11-12T09:04:00.050Z INFO  [fee] payment received child_id=4 amount=9500.00 receipt=TS-REC-1008
+2026-11-12T09:05:00.255Z INFO  [http] 10.20.4.142 GET /api/children 200 28ms
+2026-11-12T09:06:00.602Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-12T09:07:00.657Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-12T09:08:00.053Z INFO  [http] 10.20.4.90 GET /api/auth/me 200 76ms
+2026-11-12T09:09:00.172Z WARN  [auth] login failed user=karthik.s@gmail.com reason=bad_password
+2026-11-12T09:10:00.302Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-12T09:11:00.268Z INFO  [http] 10.20.4.196 GET /api/account/profile 200 8ms
+2026-11-12T09:12:00.199Z INFO  [fee] payment received child_id=7 amount=8500.00 receipt=TS-REC-1034
+2026-11-12T09:13:00.994Z INFO  [http] 10.20.4.186 GET /api/auth/me 200 10ms
+2026-11-12T09:14:00.685Z INFO  [http] 10.20.4.17 GET /api/teachers 200 73ms
+2026-11-12T09:15:00.118Z INFO  [http] 10.20.4.16 GET /api/teachers 200 66ms
+2026-11-12T09:16:00.085Z INFO  [http] 10.20.4.128 GET /api/children 200 18ms
+2026-11-12T09:17:00.837Z INFO  [fee] payment received child_id=2 amount=9500.00 receipt=TS-REC-1023
+2026-11-12T09:18:00.192Z INFO  [http] 10.20.4.85 GET /api/children 200 71ms
+2026-11-12T09:19:00.230Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-12T09:20:00.889Z INFO  [auth] login ok user=nithya.k@gmail.com sid=f03b66bdd630b2a5bb905716b736cf9a9f8dea8678d1f8ce
+2026-11-12T09:21:00.008Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-12T09:22:00.236Z INFO  [http] 10.20.4.184 GET /api/fees 200 67ms
+2026-11-12T09:23:00.522Z INFO  [fee] payment received child_id=3 amount=11000.00 receipt=TS-REC-1028
+2026-11-12T09:24:00.979Z INFO  [sms] sent attendance alert to +919003344556
+2026-11-12T09:25:00.885Z INFO  [sms] sent attendance alert to +919003344556
+2026-11-12T09:26:00.971Z INFO  [http] 10.20.4.147 GET /api/fees 200 53ms
+2026-11-12T09:27:00.560Z INFO  [http] 10.20.4.186 GET /api/account/profile 200 24ms
+2026-11-12T09:28:00.461Z WARN  [auth] login failed user=karthik.s@gmail.com reason=bad_password
+2026-11-12T09:29:00.570Z INFO  [http] 10.20.4.164 GET /api/children 200 12ms
+2026-11-12T09:30:00.420Z INFO  [auth] login ok user=arjun.p@gmail.com sid=ef35824a8b7064d7bae532dca940da718a6095fb53f553cc
+2026-11-12T09:31:00.835Z INFO  [http] 10.20.4.32 GET /gallery/art-day.svg 200 68ms
+2026-11-12T09:32:00.078Z INFO  [http] 10.20.4.77 GET /api/account/profile 200 72ms
+2026-11-12T09:33:00.983Z WARN  [auth] login failed user=nithya.k@gmail.com reason=bad_password
+2026-11-12T09:34:00.544Z INFO  [fee] payment received child_id=5 amount=11000.00 receipt=TS-REC-1028
+2026-11-12T09:35:00.373Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-12T09:36:00.104Z INFO  [http] 10.20.4.155 GET /api/account/profile 200 19ms
+2026-11-12T09:37:00.224Z INFO  [http] 10.20.4.100 GET /api/fees 200 43ms
+2026-11-12T09:38:00.878Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-12T09:39:00.736Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-12T09:40:00.238Z WARN  [auth] login failed user=nithya.k@gmail.com reason=bad_password
+2026-11-12T09:41:00.494Z INFO  [http] 10.20.4.19 GET /api/auth/me 200 39ms
+2026-11-12T09:42:00.254Z INFO  [http] 10.20.4.170 GET /api/children 200 25ms
+2026-11-12T09:43:00.396Z INFO  [fee] payment received child_id=2 amount=11000.00 receipt=TS-REC-1027
+2026-11-12T09:44:00.704Z WARN  [auth] login failed user=meera.r@yahoo.in reason=bad_password
+2026-11-12T09:45:00.938Z INFO  [auth] login ok user=nithya.k@gmail.com sid=6f24536489a1f8ae4f458d2f347f997d1f6071003e6de222
+2026-11-12T09:46:00.107Z INFO  [http] 10.20.4.167 GET /api/account/profile 200 74ms
+2026-11-12T09:47:00.287Z INFO  [http] 10.20.4.88 GET /api/teachers 200 47ms
+2026-11-12T09:48:00.399Z INFO  [http] 10.20.4.166 GET /gallery/art-day.svg 200 58ms
+2026-11-12T09:49:00.453Z INFO  [http] 10.20.4.25 GET /api/children 200 11ms
+2026-11-12T09:50:00.921Z INFO  [auth] login ok user=arjun.p@gmail.com sid=2e46027d3abbf34042b2cb9b6e1c952450d129cf3732cb6b
+2026-11-12T09:51:00.851Z INFO  [http] 10.20.4.100 GET /api/account/profile 200 51ms
+2026-11-12T09:52:00.881Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-12T09:53:00.728Z INFO  [http] 10.20.4.51 GET /api/teachers 200 77ms
+2026-11-12T09:54:00.638Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-12T09:55:00.569Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-12T09:56:00.955Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-12T09:57:00.897Z INFO  [http] 10.20.4.20 GET /api/children 200 47ms
+2026-11-12T09:58:00.318Z INFO  [http] 10.20.4.22 GET /api/auth/me 200 33ms
+2026-11-12T09:59:00.117Z INFO  [auth] login ok user=meera.r@yahoo.in sid=2d51350e022b0c1c587030b42efd7a6e52f1195b728c5b69
+2026-11-13T10:00:00.125Z INFO  [auth] login ok user=deepa.m@gmail.com sid=7ee00258e298405e4e6e7918518da5c2e4f62aecf61e477b
+2026-11-13T10:01:00.549Z INFO  [auth] login ok user=karthik.s@gmail.com sid=df60168325cd03a329d2a0bea992c064b210c01d50b9fd00
+2026-11-13T10:02:00.936Z INFO  [http] 10.20.4.65 GET /gallery/art-day.svg 200 35ms
+2026-11-13T10:03:00.788Z INFO  [http] 10.20.4.92 GET /api/auth/me 200 24ms
+2026-11-13T10:04:00.121Z INFO  [http] 10.20.4.193 GET /api/account/profile 200 87ms
+2026-11-13T10:05:00.879Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-13T10:06:00.206Z INFO  [sms] sent attendance alert to +919003344556
+2026-11-13T10:07:00.566Z INFO  [http] 10.20.4.142 GET /api/teachers 200 28ms
+2026-11-13T10:08:00.976Z INFO  [http] 10.20.4.140 GET /api/account/profile 200 83ms
+2026-11-13T10:09:00.326Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-13T10:10:00.450Z INFO  [http] 10.20.4.144 GET /api/auth/me 200 5ms
+2026-11-13T10:11:00.749Z INFO  [http] 10.20.4.127 GET /api/fees 200 55ms
+2026-11-13T10:12:00.114Z INFO  [http] 10.20.4.146 GET /gallery/art-day.svg 200 12ms
+2026-11-13T10:13:00.044Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-13T10:14:00.702Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-13T10:15:00.042Z INFO  [http] 10.20.4.74 GET /api/children 200 34ms
+2026-11-13T10:16:00.899Z INFO  [fee] payment received child_id=2 amount=9500.00 receipt=TS-REC-1023
+2026-11-13T10:17:00.221Z INFO  [fee] payment received child_id=4 amount=11000.00 receipt=TS-REC-1035
+2026-11-13T10:18:00.300Z INFO  [auth] login ok user=meera.r@yahoo.in sid=b7fa90efcca52c8b1cdaad99e87b303771cdfdce8b4ff740
+2026-11-13T10:19:00.628Z INFO  [sms] sent attendance alert to +919003344556
+2026-11-13T10:20:00.129Z INFO  [http] 10.20.4.38 GET /api/account/profile 200 82ms
+2026-11-13T10:21:00.206Z INFO  [auth] login ok user=nithya.k@gmail.com sid=99d100a6ed67ada223d4c8833a2585dcf4d36f790eee16b1
+2026-11-13T10:22:00.391Z INFO  [auth] login ok user=arjun.p@gmail.com sid=7af965353370ac4a3249a4498f3c805e9090e3894ea00c51
+2026-11-13T10:23:00.791Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-13T10:24:00.988Z INFO  [http] 10.20.4.84 GET /gallery/art-day.svg 200 47ms
+2026-11-13T10:25:00.193Z INFO  [http] 10.20.4.41 GET /api/auth/me 200 40ms
+2026-11-13T10:26:00.135Z INFO  [http] 10.20.4.174 GET /gallery/art-day.svg 200 69ms
+2026-11-13T10:27:00.514Z INFO  [http] 10.20.4.53 GET /api/fees 200 81ms
+2026-11-13T10:28:00.935Z INFO  [auth] login ok user=arjun.p@gmail.com sid=836b5cc9ac62bb211d51a5081de0badebad4e3211ee49b12
+2026-11-13T10:29:00.234Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-13T10:30:00.032Z INFO  [auth] login ok user=nithya.k@gmail.com sid=bebe69d8bf7c7f35edb1869f7d06d11367dcdea8f0c1ef04
+2026-11-13T10:31:00.538Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-13T10:32:00.051Z INFO  [fee] payment received child_id=3 amount=9500.00 receipt=TS-REC-1004
+2026-11-13T10:33:00.220Z INFO  [http] 10.20.4.64 GET /api/fees 200 77ms
+2026-11-13T10:34:00.264Z INFO  [fee] payment received child_id=1 amount=10500.00 receipt=TS-REC-1048
+2026-11-13T10:35:00.250Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-13T10:36:00.139Z INFO  [http] 10.20.4.75 GET /gallery/art-day.svg 200 80ms
+2026-11-13T10:37:00.513Z INFO  [http] 10.20.4.31 GET /gallery/art-day.svg 200 59ms
+2026-11-13T10:38:00.687Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-13T10:39:00.121Z INFO  [http] 10.20.4.14 GET /api/fees 200 90ms
+2026-11-13T10:40:00.713Z INFO  [http] 10.20.4.60 GET /api/account/profile 200 35ms
+2026-11-13T10:41:00.127Z INFO  [http] 10.20.4.143 GET /api/teachers 200 63ms
+2026-11-13T10:42:00.655Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-13T10:43:00.584Z INFO  [http] 10.20.4.76 GET /api/fees 200 47ms
+2026-11-13T10:44:00.601Z INFO  [http] 10.20.4.158 GET /gallery/art-day.svg 200 76ms
+2026-11-13T10:45:00.613Z INFO  [fee] payment received child_id=1 amount=10500.00 receipt=TS-REC-1021
+2026-11-13T10:46:00.419Z INFO  [http] 10.20.4.131 GET /api/children 200 65ms
+2026-11-13T10:47:00.651Z INFO  [http] 10.20.4.161 GET /api/auth/me 200 38ms
+2026-11-13T10:48:00.114Z INFO  [http] 10.20.4.155 GET /gallery/art-day.svg 200 39ms
+2026-11-13T10:49:00.545Z INFO  [http] 10.20.4.137 GET /api/auth/me 200 13ms
+2026-11-13T10:50:00.108Z INFO  [http] 10.20.4.56 GET /api/account/profile 200 25ms
+2026-11-13T10:51:00.459Z INFO  [auth] login ok user=nithya.k@gmail.com sid=b34738ddfb1f5d5f644f186f826c37bc4751b4a895e8ca6c
+2026-11-13T10:52:00.448Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-13T10:53:00.613Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-13T10:54:00.092Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-13T10:55:00.324Z INFO  [http] 10.20.4.193 GET /api/account/profile 200 52ms
+2026-11-13T10:56:00.913Z INFO  [http] 10.20.4.37 GET /api/teachers 200 49ms
+2026-11-13T10:57:00.105Z INFO  [http] 10.20.4.75 GET /api/fees 200 38ms
+2026-11-13T10:58:00.635Z INFO  [auth] login ok user=nithya.k@gmail.com sid=f789abbf7ad99828e7d1fbe6d895f166f0db1c4b28c44f50
+2026-11-13T10:59:00.536Z INFO  [sms] sent attendance alert to +919003344556
+2026-11-13T11:00:00.937Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-13T11:01:00.042Z INFO  [fee] payment received child_id=4 amount=11000.00 receipt=TS-REC-1027
+2026-11-13T11:02:00.289Z INFO  [http] 10.20.4.65 GET /gallery/art-day.svg 200 86ms
+2026-11-13T11:03:00.956Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-13T11:04:00.466Z INFO  [http] 10.20.4.13 GET /gallery/art-day.svg 200 19ms
+2026-11-13T11:05:00.395Z INFO  [auth] login ok user=nithya.k@gmail.com sid=ec5e0c80608b75d70f936798585a405ad98124cc216747f8
+2026-11-13T11:06:00.926Z INFO  [fee] payment received child_id=5 amount=10500.00 receipt=TS-REC-1024
+2026-11-13T11:07:00.327Z INFO  [http] 10.20.4.191 GET /api/teachers 200 53ms
+2026-11-13T11:08:00.834Z INFO  [http] 10.20.4.63 GET /api/fees 200 12ms
+2026-11-13T11:09:00.683Z INFO  [http] 10.20.4.25 GET /api/auth/me 200 69ms
+2026-11-13T11:10:00.982Z INFO  [http] 10.20.4.188 GET /api/account/profile 200 36ms
+2026-11-13T11:11:00.929Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-13T11:12:00.477Z INFO  [http] 10.20.4.66 GET /api/auth/me 200 81ms
+2026-11-13T11:13:00.380Z INFO  [http] 10.20.4.155 GET /gallery/art-day.svg 200 25ms
+2026-11-13T11:14:00.774Z INFO  [sms] sent attendance alert to +919003344556
+2026-11-13T11:15:00.463Z INFO  [http] 10.20.4.182 GET /api/fees 200 62ms
+2026-11-13T11:16:00.677Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-13T11:17:00.561Z INFO  [http] 10.20.4.52 GET /api/teachers 200 12ms
+2026-11-13T11:18:00.605Z INFO  [http] 10.20.4.160 GET /api/fees 200 84ms
+2026-11-13T11:19:00.544Z INFO  [http] 10.20.4.57 GET /api/auth/me 200 81ms
+2026-11-14T11:20:00.069Z INFO  [http] 10.20.4.166 GET /api/teachers 200 62ms
+2026-11-14T11:21:00.681Z INFO  [auth] login ok user=karthik.s@gmail.com sid=b04cf445a88704f8b94c003da0a7956f5f39d8bcf262be00
+2026-11-14T11:22:00.625Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-14T11:23:00.944Z INFO  [http] 10.20.4.72 GET /api/children 200 33ms
+2026-11-14T11:24:00.193Z INFO  [http] 10.20.4.131 GET /api/children 200 20ms
+2026-11-14T11:25:00.779Z INFO  [http] 10.20.4.139 GET /api/children 200 14ms
+2026-11-14T11:26:00.199Z INFO  [http] 10.20.4.103 GET /gallery/art-day.svg 200 90ms
+2026-11-14T11:27:00.705Z INFO  [http] 10.20.4.102 GET /api/children 200 31ms
+2026-11-14T11:28:00.301Z INFO  [http] 10.20.4.72 GET /api/account/profile 200 48ms
+2026-11-14T11:29:00.412Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-14T11:30:00.012Z WARN  [auth] login failed user=karthik.s@gmail.com reason=bad_password
+2026-11-14T11:31:00.647Z INFO  [http] 10.20.4.103 GET /api/children 200 79ms
+2026-11-14T11:32:00.382Z INFO  [http] 10.20.4.148 GET /api/teachers 200 33ms
+2026-11-14T11:33:00.885Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-14T11:34:00.197Z INFO  [http] 10.20.4.110 GET /api/children 200 43ms
+2026-11-14T11:35:00.154Z INFO  [fee] payment received child_id=3 amount=11000.00 receipt=TS-REC-1046
+2026-11-14T11:36:00.978Z INFO  [auth] login ok user=deepa.m@gmail.com sid=e598c308bf022fe9f6c25e493147ce720b803749cab9e5f3
+2026-11-14T11:37:00.405Z INFO  [http] 10.20.4.155 GET /api/fees 200 7ms
+2026-11-14T11:38:00.441Z INFO  [http] 10.20.4.151 GET /api/teachers 200 52ms
+2026-11-14T11:39:00.907Z INFO  [http] 10.20.4.80 GET /api/fees 200 61ms
+2026-11-14T11:40:00.138Z INFO  [http] 10.20.4.42 GET /api/children 200 24ms
+2026-11-14T11:41:00.467Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-14T11:42:00.230Z WARN  [auth] login failed user=deepa.m@gmail.com reason=bad_password
+2026-11-14T11:43:00.169Z INFO  [http] 10.20.4.12 GET /gallery/art-day.svg 200 25ms
+2026-11-14T11:44:00.859Z INFO  [http] 10.20.4.48 GET /api/auth/me 200 31ms
+2026-11-14T11:45:00.968Z INFO  [http] 10.20.4.45 GET /api/teachers 200 50ms
+2026-11-14T11:46:00.840Z INFO  [http] 10.20.4.189 GET /api/fees 200 62ms
+2026-11-14T11:47:00.916Z INFO  [http] 10.20.4.143 GET /api/account/profile 200 42ms
+2026-11-14T11:48:00.675Z WARN  [auth] login failed user=meera.r@yahoo.in reason=bad_password
+2026-11-14T11:49:00.558Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-14T11:50:00.290Z INFO  [http] 10.20.4.28 GET /gallery/art-day.svg 200 36ms
+2026-11-14T11:51:00.564Z INFO  [auth] login ok user=meera.r@yahoo.in sid=9cf5cace5f71d4685d173893f4ffe43695d7ff8ba8d48d59
+2026-11-14T11:52:00.352Z WARN  [auth] login failed user=deepa.m@gmail.com reason=bad_password
+2026-11-14T11:53:00.090Z INFO  [http] 10.20.4.126 GET /api/teachers 200 64ms
+2026-11-14T11:54:00.952Z INFO  [http] 10.20.4.18 GET /api/fees 200 28ms
+2026-11-14T11:55:00.985Z INFO  [auth] login ok user=deepa.m@gmail.com sid=fbd5671b06fa2b159aaeb92d3aace4e61ef89e8fafba74c7
+2026-11-14T11:56:00.211Z INFO  [sms] sent attendance alert to +919003344556
+2026-11-14T11:57:00.392Z INFO  [http] 10.20.4.167 GET /api/fees 200 79ms
+2026-11-14T11:58:00.851Z INFO  [http] 10.20.4.51 GET /api/auth/me 200 5ms
+2026-11-14T11:59:00.104Z INFO  [http] 10.20.4.183 GET /api/children 200 39ms
+2026-11-14T12:00:00.094Z INFO  [http] 10.20.4.125 GET /api/account/profile 200 16ms
+2026-11-14T12:01:00.522Z INFO  [http] 10.20.4.23 GET /api/children 200 23ms
+2026-11-14T12:02:00.234Z INFO  [http] 10.20.4.107 GET /api/children 200 13ms
+2026-11-14T12:03:00.365Z INFO  [fee] payment received child_id=4 amount=10500.00 receipt=TS-REC-1049
+2026-11-14T12:04:00.965Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-14T12:05:00.201Z INFO  [http] 10.20.4.16 GET /api/auth/me 200 27ms
+2026-11-14T12:06:00.047Z INFO  [http] 10.20.4.130 GET /api/auth/me 200 60ms
+2026-11-14T12:07:00.498Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-14T12:08:00.068Z INFO  [http] 10.20.4.160 GET /api/teachers 200 26ms
+2026-11-14T12:09:00.506Z INFO  [auth] login ok user=arjun.p@gmail.com sid=6b5898a7cc5280987bf766a42db790567d5a649487b96aae
+2026-11-14T12:10:00.420Z INFO  [http] 10.20.4.198 GET /api/children 200 40ms
+2026-11-14T12:11:00.074Z INFO  [http] 10.20.4.174 GET /api/fees 200 45ms
+2026-11-14T12:12:00.660Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-14T12:13:00.853Z INFO  [http] 10.20.4.182 GET /gallery/art-day.svg 200 18ms
+2026-11-14T12:14:00.347Z INFO  [http] 10.20.4.103 GET /gallery/art-day.svg 200 38ms
+2026-11-14T12:15:00.264Z INFO  [http] 10.20.4.104 GET /api/fees 200 58ms
+2026-11-14T12:16:00.920Z INFO  [http] 10.20.4.45 GET /api/account/profile 200 61ms
+2026-11-14T12:17:00.147Z INFO  [http] 10.20.4.68 GET /api/auth/me 200 81ms
+2026-11-14T12:18:00.975Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-14T12:19:00.590Z INFO  [auth] login ok user=karthik.s@gmail.com sid=064782d8d1eec08e386463af0b6495452638a5aa73995034
+2026-11-14T12:20:00.805Z INFO  [auth] login ok user=arjun.p@gmail.com sid=683bba2bab165c8136648f074a7a6a25f96e5ba9ac0dace1
+2026-11-14T12:21:00.712Z INFO  [http] 10.20.4.195 GET /api/fees 200 67ms
+2026-11-14T12:22:00.296Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-14T12:23:00.128Z INFO  [http] 10.20.4.104 GET /api/fees 200 51ms
+2026-11-14T12:24:00.457Z WARN  [auth] login failed user=karthik.s@gmail.com reason=bad_password
+2026-11-14T12:25:00.537Z INFO  [http] 10.20.4.148 GET /gallery/art-day.svg 200 26ms
+2026-11-14T12:26:00.251Z INFO  [http] 10.20.4.155 GET /gallery/art-day.svg 200 8ms
+2026-11-14T12:27:00.182Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-14T12:28:00.565Z INFO  [auth] login ok user=arjun.p@gmail.com sid=ee554896168e993ee1a70ee66d2acd45259938d524c3d503
+2026-11-14T12:29:00.767Z INFO  [auth] login ok user=arjun.p@gmail.com sid=5bb44dbc8d8290bb86a68b3db0abc360a9b60e9eadc93808
+2026-11-14T12:30:00.131Z INFO  [http] 10.20.4.45 GET /api/auth/me 200 30ms
+2026-11-14T12:31:00.156Z INFO  [http] 10.20.4.109 GET /api/teachers 200 31ms
+2026-11-14T12:32:00.780Z INFO  [http] 10.20.4.98 GET /api/teachers 200 74ms
+2026-11-14T12:33:00.494Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-14T12:34:00.129Z INFO  [http] 10.20.4.100 GET /api/auth/me 200 71ms
+2026-11-14T12:35:00.562Z WARN  [auth] login failed user=nithya.k@gmail.com reason=bad_password
+2026-11-14T12:36:00.228Z WARN  [auth] login failed user=arjun.p@gmail.com reason=bad_password
+2026-11-14T12:37:00.842Z INFO  [http] 10.20.4.18 GET /api/auth/me 200 82ms
+2026-11-14T12:38:00.855Z INFO  [http] 10.20.4.94 GET /gallery/art-day.svg 200 5ms
+2026-11-14T12:39:00.161Z INFO  [http] 10.20.4.80 GET /api/children 200 78ms
+2026-11-15T12:40:00.969Z INFO  [fee] payment received child_id=4 amount=10500.00 receipt=TS-REC-1022
+2026-11-15T12:41:00.209Z INFO  [fee] payment received child_id=6 amount=11000.00 receipt=TS-REC-1009
+2026-11-15T12:42:00.913Z INFO  [http] 10.20.4.96 GET /api/account/profile 200 25ms
+2026-11-15T12:43:00.086Z INFO  [http] 10.20.4.112 GET /api/auth/me 200 49ms
+2026-11-15T12:44:00.906Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-15T12:45:00.166Z INFO  [http] 10.20.4.33 GET /api/fees 200 45ms
+2026-11-15T12:46:00.160Z INFO  [http] 10.20.4.92 GET /api/auth/me 200 28ms
+2026-11-15T12:47:00.146Z INFO  [fee] payment received child_id=1 amount=9500.00 receipt=TS-REC-1022
+2026-11-15T12:48:00.899Z INFO  [http] 10.20.4.79 GET /api/account/profile 200 11ms
+2026-11-15T12:49:00.665Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-15T12:50:00.581Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-15T12:51:00.219Z INFO  [sms] sent attendance alert to +919003344556
+2026-11-15T12:52:00.445Z INFO  [http] 10.20.4.105 GET /api/children 200 35ms
+2026-11-15T12:53:00.754Z INFO  [auth] login ok user=nithya.k@gmail.com sid=97956d820fe4976332ae832dcc05831aa444482b302b7a6a
+2026-11-15T12:54:00.112Z INFO  [http] 10.20.4.119 GET /gallery/art-day.svg 200 28ms
+2026-11-15T12:55:00.497Z INFO  [sms] sent attendance alert to +919830055667
+2026-11-15T12:56:00.740Z INFO  [http] 10.20.4.125 GET /api/children 200 74ms
+2026-11-15T12:57:00.767Z INFO  [http] 10.20.4.115 GET /api/auth/me 200 30ms
+2026-11-15T12:58:00.282Z INFO  [http] 10.20.4.110 GET /api/fees 200 32ms
+2026-11-15T12:59:00.182Z INFO  [http] 10.20.4.163 GET /api/fees 200 5ms
+2026-11-15T13:00:00.694Z INFO  [http] 10.20.4.34 GET /api/account/profile 200 83ms
+2026-11-15T13:01:00.952Z INFO  [http] 10.20.4.173 GET /api/children 200 75ms
+2026-11-15T13:02:00.935Z INFO  [http] 10.20.4.142 GET /api/account/profile 200 18ms
+2026-11-15T13:03:00.784Z INFO  [auth] login ok user=nithya.k@gmail.com sid=6b185c0bf8ea4cb2f8a66b64708b70f376eb758ed698ba55
+2026-11-15T13:04:00.704Z INFO  [auth] login ok user=nithya.k@gmail.com sid=954ff5536c7adbe53b31777d2919597c4b73b923a2bd5837
+2026-11-15T13:05:00.640Z INFO  [http] 10.20.4.35 GET /api/account/profile 200 85ms
+2026-11-15T13:06:00.739Z INFO  [auth] login ok user=nithya.k@gmail.com sid=6facdeb7c06e3ea4a6f7bd2aa690d6dabd4aeb845fbe5b03
+2026-11-15T13:07:00.780Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-15T13:08:00.669Z INFO  [http] 10.20.4.149 GET /api/auth/me 200 77ms
+2026-11-15T13:09:00.633Z INFO  [auth] login ok user=karthik.s@gmail.com sid=9d3e9e329bc2db3b85afaa71058b62ff446e87a14a80bbb3
+2026-11-15T13:10:00.312Z INFO  [http] 10.20.4.48 GET /api/account/profile 200 48ms
+2026-11-15T13:11:00.048Z WARN  [auth] login failed user=meera.r@yahoo.in reason=bad_password
+2026-11-15T13:12:00.676Z INFO  [auth] login ok user=deepa.m@gmail.com sid=29385beefaa86f8d2c8b013d15992725fdbb9c88ca2e87c2
+2026-11-15T13:13:00.740Z WARN  [auth] login failed user=karthik.s@gmail.com reason=bad_password
+2026-11-15T13:14:00.953Z INFO  [fee] payment received child_id=3 amount=10500.00 receipt=TS-REC-1044
+2026-11-15T13:15:00.262Z INFO  [auth] login ok user=nithya.k@gmail.com sid=29105afc897b60cf4ddd764a4a3a7941d8189d05fb1adae0
+2026-11-15T13:16:00.654Z INFO  [auth] login ok user=deepa.m@gmail.com sid=9eb0e1b727464d63bef44dc45866abfc321648c73a4b60fd
+2026-11-15T13:17:00.262Z INFO  [http] 10.20.4.41 GET /api/auth/me 200 69ms
+2026-11-15T13:18:00.779Z WARN  [auth] login failed user=karthik.s@gmail.com reason=bad_password
+2026-11-15T13:19:00.639Z INFO  [http] 10.20.4.196 GET /api/fees 200 17ms
+2026-11-15T13:20:00.164Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-15T13:21:00.151Z INFO  [auth] login ok user=meera.r@yahoo.in sid=fbe98ee97e9978f3b8a97a3055438467fb55c0c80ca1ba2d
+2026-11-15T13:22:00.026Z INFO  [fee] payment received child_id=1 amount=10500.00 receipt=TS-REC-1010
+2026-11-15T13:23:00.008Z INFO  [http] 10.20.4.85 GET /api/fees 200 58ms
+2026-11-15T13:24:00.236Z INFO  [http] 10.20.4.54 GET /api/teachers 200 70ms
+2026-11-15T13:25:00.569Z INFO  [fee] payment received child_id=1 amount=8500.00 receipt=TS-REC-1003
+2026-11-15T13:26:00.764Z INFO  [auth] login ok user=arjun.p@gmail.com sid=b28d9ea6402a2c85f722baac25d59aef5c5ae347e7d4c18c
+2026-11-15T13:27:00.239Z INFO  [http] 10.20.4.186 GET /api/teachers 200 35ms
+2026-11-15T13:28:00.585Z INFO  [auth] login ok user=meera.r@yahoo.in sid=6844f6d97870930e94e40938c2160c7cc286430aa5b1fb03
+2026-11-15T13:29:00.787Z INFO  [fee] payment received child_id=5 amount=8500.00 receipt=TS-REC-1022
+2026-11-15T13:30:00.342Z WARN  [auth] login failed user=nithya.k@gmail.com reason=bad_password
+2026-11-15T13:31:00.760Z INFO  [auth] login ok user=arjun.p@gmail.com sid=6f1052699a1a632f87b8f4e54b10c244d9d10c5542e1c89b
+2026-11-15T13:32:00.062Z INFO  [http] 10.20.4.179 GET /api/teachers 200 31ms
+2026-11-15T13:33:00.899Z INFO  [http] 10.20.4.181 GET /api/fees 200 15ms
+2026-11-15T13:34:00.961Z INFO  [http] 10.20.4.33 GET /api/fees 200 12ms
+2026-11-15T13:35:00.381Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-15T13:36:00.811Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-15T13:37:00.950Z INFO  [http] 10.20.4.55 GET /api/fees 200 64ms
+2026-11-15T13:38:00.123Z INFO  [http] 10.20.4.136 GET /gallery/art-day.svg 200 44ms
+2026-11-15T13:39:00.281Z INFO  [sms] sent attendance alert to +919790123456
+2026-11-15T13:40:00.732Z INFO  [http] 10.20.4.70 GET /gallery/art-day.svg 200 78ms
+2026-11-15T13:41:00.317Z INFO  [http] 10.20.4.175 GET /api/fees 200 17ms
+2026-11-15T13:42:00.266Z INFO  [http] 10.20.4.68 GET /api/children 200 25ms
+2026-11-15T13:43:00.380Z INFO  [fee] payment received child_id=5 amount=10500.00 receipt=TS-REC-1037
+2026-11-15T13:44:00.253Z INFO  [http] 10.20.4.103 GET /api/children 200 68ms
+2026-11-15T13:45:00.368Z INFO  [auth] login ok user=arjun.p@gmail.com sid=15a8b714c6afdbad0aebaa5c677d008c68a7b40d749ee75d
+2026-11-15T13:46:00.910Z INFO  [fee] payment received child_id=1 amount=10500.00 receipt=TS-REC-1009
+2026-11-15T13:47:00.743Z INFO  [http] 10.20.4.36 GET /api/teachers 200 73ms
+2026-11-15T13:48:00.030Z INFO  [http] 10.20.4.150 GET /api/children 200 55ms
+2026-11-15T13:49:00.630Z INFO  [http] 10.20.4.69 GET /api/teachers 200 25ms
+2026-11-15T13:50:00.263Z INFO  [http] 10.20.4.18 GET /api/auth/me 200 12ms
+2026-11-15T13:51:00.776Z INFO  [http] 10.20.4.10 GET /api/children 200 63ms
+2026-11-15T13:52:00.351Z INFO  [http] 10.20.4.66 GET /api/teachers 200 68ms
+2026-11-15T13:53:00.356Z INFO  [auth] login ok user=nithya.k@gmail.com sid=2be7e4964c09db301b44004f46dccb83ffee8d61c3a6f7a2
+2026-11-15T13:54:00.126Z INFO  [auth] login ok user=deepa.m@gmail.com sid=4c2518383944e8bcfbe292d0f80288ea8fecf71fb2084627
+2026-11-15T13:55:00.705Z INFO  [http] 10.20.4.59 GET /api/account/profile 200 58ms
+2026-11-15T13:56:00.465Z INFO  [auth] login ok user=meera.r@yahoo.in sid=d75f6888182c75d1c47d4f2e82b428cb82836f88fb8ba20e
+2026-11-15T13:57:00.238Z INFO  [http] 10.20.4.131 GET /api/account/profile 200 31ms
+2026-11-15T13:58:00.908Z INFO  [http] 10.20.4.59 GET /api/auth/me 200 8ms
+2026-11-15T13:59:00.976Z DEBUG [auth] login payload {"email":"karthik.s@gmail.com","password":"Karthik2024!"}
+2026-11-16T14:00:00.657Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-16T14:01:00.216Z INFO  [auth] login ok user=karthik.s@gmail.com sid=77f63e23e723f9c6067c94073a962e4aaa345318e402baff
+2026-11-16T14:02:00.678Z INFO  [http] 10.20.4.90 GET /api/fees 200 11ms
+2026-11-16T14:03:00.734Z INFO  [http] 10.20.4.182 GET /api/account/profile 200 75ms
+2026-11-16T14:04:00.952Z INFO  [http] 10.20.4.179 GET /api/children 200 67ms
+2026-11-16T14:05:00.233Z INFO  [http] 10.20.4.30 GET /api/fees 200 82ms
+2026-11-16T14:06:00.149Z INFO  [http] 10.20.4.128 GET /api/auth/me 200 44ms
+2026-11-16T14:07:00.233Z INFO  [http] 10.20.4.143 GET /api/account/profile 200 19ms
+2026-11-16T14:08:00.221Z INFO  [http] 10.20.4.188 GET /api/account/profile 200 12ms
+2026-11-16T14:09:00.607Z INFO  [http] 10.20.4.68 GET /api/teachers 200 73ms
+2026-11-16T14:10:00.419Z INFO  [auth] login ok user=nithya.k@gmail.com sid=cbfedd8c5da8cc69620dc07423cff9a93db5241ea6ae7d27
+2026-11-16T14:11:00.887Z INFO  [http] 10.20.4.110 GET /api/teachers 200 51ms
+2026-11-16T14:12:00.196Z INFO  [http] 10.20.4.11 GET /gallery/art-day.svg 200 10ms
+2026-11-16T14:13:00.805Z DEBUG [auth] login payload {"email":"deepa.m@gmail.com","password":"Deepa@Parent1"}
+2026-11-16T14:14:00.393Z INFO  [fee] payment received child_id=5 amount=10500.00 receipt=TS-REC-1043
+2026-11-16T14:15:00.514Z INFO  [auth] login ok user=meera.r@yahoo.in sid=5bd0c037940af29acccdd1fd43557e8e6d09d293ef9db64e
+2026-11-16T14:16:00.695Z INFO  [http] 10.20.4.162 GET /api/teachers 200 52ms
+2026-11-16T14:17:00.183Z INFO  [http] 10.20.4.192 GET /api/auth/me 200 42ms
+2026-11-16T14:18:00.838Z INFO  [http] 10.20.4.80 GET /api/auth/me 200 45ms
+2026-11-16T14:19:00.319Z INFO  [sms] sent attendance alert to +919003344556

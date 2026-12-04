@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+<rect width="200" height="200" fill="#3F2A56"/>
+<circle cx="100" cy="80" r="40" fill="rgba(255,255,255,0.15)"/>
+<text x="100" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" fill="#fff" font-weight="bold">D</text>
+<text x="100" y="170" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="rgba(255,255,255,0.7)">Dinesh</text>
+</svg>

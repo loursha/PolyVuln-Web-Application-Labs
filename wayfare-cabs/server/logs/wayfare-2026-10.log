@@ -1,0 +1,600 @@
+2026-10-15T06:00:00.818Z INFO  [http] 10.20.4.12 GET /api/rides/estimate 200 28ms
+2026-10-15T06:01:00.842Z INFO  [sms] sent otp to +919003344556
+2026-10-15T06:02:00.487Z INFO  [sms] sent otp to +919830055667
+2026-10-15T06:03:00.243Z INFO  [http] 106.51.1.218 GET /static/drivers/suresh.jpg 200 39ms
+2026-10-15T06:04:00.029Z WARN  [auth] login failed user=vikram.s@gmail.com reason=bad_password
+2026-10-15T06:05:00.176Z INFO  [ride] booked ride_id=1005 fare=248.00 method=card
+2026-10-15T06:06:00.855Z INFO  [http] 49.205.31.23 GET /api/rides 200 74ms
+2026-10-15T06:07:00.797Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 32ms
+2026-10-15T06:08:00.196Z INFO  [http] 106.51.231.113 GET /api/rides/estimate 200 80ms
+2026-10-15T06:09:00.721Z INFO  [http] 10.20.4.12 GET /api/rides/places 200 99ms
+2026-10-15T06:10:00.336Z WARN  [auth] login failed user=priya.n@gmail.com reason=bad_password
+2026-10-15T06:11:00.590Z INFO  [http] 106.51.250.28 GET /api/rides/places 200 38ms
+2026-10-15T06:12:00.455Z INFO  [auth] login ok user=sneha.p@gmail.com sid=3b1c77fc4c011f1bd38f1f34920fbd01f40072e3cf347862
+2026-10-15T06:13:00.165Z INFO  [http] 10.20.4.11 GET /api/rides/places 200 115ms
+2026-10-15T06:14:00.238Z INFO  [auth] login ok user=vikram.s@gmail.com sid=df83fd989e60f210402362d53c9efc6d892aa68bfcc8c928
+2026-10-15T06:15:00.691Z INFO  [http] 49.205.238.201 GET /api/rides/estimate 200 93ms
+2026-10-15T06:16:00.050Z INFO  [http] 106.51.144.155 GET /api/feedback/search?q=cancel 200 90ms
+2026-10-15T06:17:00.593Z INFO  [http] 106.51.31.164 GET /api/rides/places 200 92ms
+2026-10-15T06:18:00.842Z INFO  [http] 49.205.16.174 GET /api/rides/estimate 200 70ms
+2026-10-15T06:19:00.749Z INFO  [auth] login ok user=vikram.s@gmail.com sid=292be01e4fc2d031c41885221c25f6aaf76fdc6c369aad6b
+2026-10-15T06:20:00.803Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=b75b48e99f73f289509dddc3ebffc5ccd8099ee02cab83bb
+2026-10-15T06:21:00.149Z INFO  [http] 10.20.4.12 GET /static/drivers/suresh.jpg 200 25ms
+2026-10-15T06:22:00.049Z INFO  [http] 49.205.92.243 GET /api/rides 200 15ms
+2026-10-15T06:23:00.903Z DEBUG [db] pool acquired conn_id=42 wait=2ms
+2026-10-15T06:24:00.177Z INFO  [http] 10.20.4.11 GET /static/drivers/suresh.jpg 200 64ms
+2026-10-15T06:25:00.602Z INFO  [http] 117.193.60.52 GET /static/drivers/suresh.jpg 200 96ms
+2026-10-15T06:26:00.653Z INFO  [http] 10.20.4.11 GET /api/auth/me 200 82ms
+2026-10-15T06:27:00.434Z DEBUG [db] pool acquired conn_id=21 wait=0ms
+2026-10-15T06:28:00.059Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-15T06:29:00.478Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 115ms
+2026-10-15T06:30:00.198Z INFO  [http] 10.20.4.12 GET /api/feedback/search?q=cancel 200 78ms
+2026-10-15T06:31:00.901Z WARN  [auth] login failed user=priya.n@gmail.com reason=bad_password
+2026-10-15T06:32:00.678Z INFO  [auth] login ok user=sneha.p@gmail.com sid=5568b9126bef73fecde3b53f79a8afba701070d26d7f79a7
+2026-10-15T06:33:00.947Z INFO  [ride] booked ride_id=1033 fare=135.00 method=card
+2026-10-15T06:34:00.341Z INFO  [http] 117.193.47.243 GET /api/feedback/search?q=cancel 200 55ms
+2026-10-15T06:35:00.495Z INFO  [sms] sent otp to +919790123456
+2026-10-15T06:36:00.191Z INFO  [http] 10.20.4.11 GET /api/rides/places 200 25ms
+2026-10-15T06:37:00.016Z INFO  [sms] sent otp to +919003344556
+2026-10-15T06:38:00.260Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 110ms
+2026-10-15T06:39:00.286Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 82ms
+2026-10-15T06:40:00.978Z DEBUG [db] pool acquired conn_id=14 wait=2ms
+2026-10-15T06:41:00.947Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 101ms
+2026-10-15T06:42:00.166Z INFO  [sms] sent otp to +919003344556
+2026-10-15T06:43:00.773Z INFO  [http] 49.205.247.215 GET /api/rides/places 200 70ms
+2026-10-15T06:44:00.263Z INFO  [http] 49.205.114.58 GET /api/rides 200 56ms
+2026-10-15T06:45:00.259Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-15T06:46:00.665Z INFO  [http] 117.193.220.175 GET /static/drivers/suresh.jpg 200 27ms
+2026-10-15T06:47:00.727Z INFO  [ride] booked ride_id=1047 fare=135.00 method=card
+2026-10-15T06:48:00.030Z INFO  [ride] booked ride_id=1048 fare=520.00 method=card
+2026-10-15T06:49:00.395Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 19ms
+2026-10-15T06:50:00.942Z INFO  [http] 49.205.236.80 GET /api/rides/places 200 31ms
+2026-10-15T06:51:00.649Z INFO  [http] 106.51.70.175 GET /api/rides/estimate 200 54ms
+2026-10-15T06:52:00.107Z INFO  [http] 10.20.4.11 GET /api/rides/places 200 69ms
+2026-10-15T06:53:00.598Z INFO  [http] 117.193.29.116 GET /api/rides 200 39ms
+2026-10-15T06:54:00.637Z INFO  [http] 106.51.39.199 GET /static/drivers/suresh.jpg 200 67ms
+2026-10-15T06:55:00.830Z INFO  [http] 106.51.188.134 GET /api/rides 200 32ms
+2026-10-15T06:56:00.788Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-15T06:57:00.389Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-15T06:58:00.204Z INFO  [http] 10.20.4.12 GET /api/feedback/search?q=cancel 200 54ms
+2026-10-15T06:59:00.922Z INFO  [http] 106.51.40.135 GET /api/rides/places 200 115ms
+2026-10-15T07:00:00.600Z INFO  [ride] booked ride_id=1060 fare=370.00 method=card
+2026-10-15T07:01:00.937Z INFO  [http] 10.20.4.12 GET /api/feedback/search?q=cancel 200 25ms
+2026-10-15T07:02:00.979Z INFO  [http] 10.20.4.12 GET /static/drivers/suresh.jpg 200 118ms
+2026-10-15T07:03:00.068Z INFO  [http] 10.20.4.11 GET /api/rides/places 200 57ms
+2026-10-15T07:04:00.795Z INFO  [ride] booked ride_id=1064 fare=370.00 method=upi
+2026-10-15T07:05:00.302Z INFO  [http] 10.20.4.12 GET /api/feedback/search?q=cancel 200 98ms
+2026-10-15T07:06:00.922Z INFO  [http] 117.193.219.117 GET /api/rides/places 200 56ms
+2026-10-15T07:07:00.413Z INFO  [http] 10.20.4.11 GET /static/drivers/suresh.jpg 200 110ms
+2026-10-15T07:08:00.123Z INFO  [http] 106.51.159.203 GET /api/rides/places 200 16ms
+2026-10-15T07:09:00.308Z WARN  [auth] login failed user=priya.n@gmail.com reason=bad_password
+2026-10-15T07:10:00.450Z INFO  [ride] booked ride_id=1070 fare=248.00 method=upi
+2026-10-15T07:11:00.324Z INFO  [http] 49.205.110.82 GET /api/rides/places 200 116ms
+2026-10-15T07:12:00.693Z INFO  [http] 49.205.177.168 GET /api/rides/places 200 39ms
+2026-10-15T07:13:00.366Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 67ms
+2026-10-15T07:14:00.513Z INFO  [http] 49.205.222.99 GET /static/drivers/suresh.jpg 200 103ms
+2026-10-15T07:15:00.939Z INFO  [auth] login ok user=sneha.p@gmail.com sid=c97570cf1dcb92107c907cbeac0ddd60132f96aa87e5a4bb
+2026-10-15T07:16:00.620Z DEBUG [db] pool acquired conn_id=17 wait=2ms
+2026-10-15T07:17:00.428Z INFO  [http] 117.193.48.11 GET /api/auth/me 200 105ms
+2026-10-15T07:18:00.598Z INFO  [http] 106.51.185.109 GET /api/feedback/search?q=cancel 200 21ms
+2026-10-15T07:19:00.806Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-15T07:20:00.605Z INFO  [http] 10.20.4.12 GET /api/rides/estimate 200 55ms
+2026-10-15T07:21:00.124Z INFO  [auth] login ok user=sneha.p@gmail.com sid=0b67c01ffff3195f80135f3b92c07423fb388dfa93ee3419
+2026-10-15T07:22:00.108Z INFO  [http] 117.193.106.24 GET /api/rides 200 73ms
+2026-10-15T07:23:00.462Z INFO  [http] 49.205.173.113 GET /api/rides/estimate 200 69ms
+2026-10-15T07:24:00.443Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 99ms
+2026-10-15T07:25:00.560Z INFO  [http] 10.20.4.12 GET /api/rides/estimate 200 74ms
+2026-10-15T07:26:00.511Z INFO  [http] 106.51.21.246 GET /api/rides/estimate 200 24ms
+2026-10-15T07:27:00.893Z INFO  [http] 49.205.227.155 GET /api/rides/estimate 200 42ms
+2026-10-15T07:28:00.055Z INFO  [http] 49.205.95.248 GET /api/auth/me 200 26ms
+2026-10-15T07:29:00.104Z INFO  [auth] login ok user=sneha.p@gmail.com sid=71bd6a2ba11015b11f5c9538f28f41ec36f2e5fa8b4ecfe5
+2026-10-15T07:30:00.447Z INFO  [http] 10.20.4.12 GET /api/rides 200 77ms
+2026-10-15T07:31:00.484Z INFO  [http] 117.193.45.125 GET /api/rides 200 77ms
+2026-10-15T07:32:00.537Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 16ms
+2026-10-15T07:33:00.795Z INFO  [auth] login ok user=sneha.p@gmail.com sid=c77d2f50540a7edca5b4eec0a0f98b7fd216d63d17418e52
+2026-10-15T07:34:00.427Z INFO  [http] 10.20.4.11 GET /api/auth/me 200 27ms
+2026-10-15T07:35:00.689Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=b3abc4aa0df28d2993a370361fd9eec39ea79497344d3bcf
+2026-10-15T07:36:00.229Z INFO  [http] 10.20.4.12 GET /static/drivers/suresh.jpg 200 72ms
+2026-10-15T07:37:00.668Z WARN  [auth] login failed user=sneha.p@gmail.com reason=bad_password
+2026-10-15T07:38:00.321Z INFO  [http] 106.51.8.169 GET /api/rides 200 42ms
+2026-10-15T07:39:00.057Z DEBUG [db] pool acquired conn_id=33 wait=7ms
+2026-10-16T07:40:00.206Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 93ms
+2026-10-16T07:41:00.165Z WARN  [auth] login failed user=priya.n@gmail.com reason=bad_password
+2026-10-16T07:42:00.728Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=da870573ca7570574185c68b3e9239e086bc8dd100f0e013
+2026-10-16T07:43:00.867Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 24ms
+2026-10-16T07:44:00.951Z INFO  [http] 10.20.4.12 GET /api/rides/places 200 11ms
+2026-10-16T07:45:00.308Z INFO  [http] 117.193.113.155 GET /api/auth/me 200 93ms
+2026-10-16T07:46:00.033Z WARN  [auth] login failed user=priya.n@gmail.com reason=bad_password
+2026-10-16T07:47:00.883Z INFO  [http] 49.205.163.87 GET /api/rides/places 200 86ms
+2026-10-16T07:48:00.081Z DEBUG [db] pool acquired conn_id=89 wait=2ms
+2026-10-16T07:49:00.608Z INFO  [auth] login ok user=priya.n@gmail.com sid=2605e88eb1312427c89aedc8c08e026d8b2ba8ad5e3b4edb
+2026-10-16T07:50:00.828Z INFO  [auth] login ok user=vikram.s@gmail.com sid=811cc109398b89b50333b50bb84c349bcaf30428b891e753
+2026-10-16T07:51:00.638Z INFO  [http] 10.20.4.12 GET /static/drivers/suresh.jpg 200 91ms
+2026-10-16T07:52:00.468Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-16T07:53:00.089Z INFO  [http] 10.20.4.11 GET /api/rides 200 38ms
+2026-10-16T07:54:00.144Z INFO  [auth] login ok user=sneha.p@gmail.com sid=f00b9fd149846d5257d7653acaafa9d88cd671b98f50044a
+2026-10-16T07:55:00.504Z INFO  [http] 10.20.4.11 GET /api/rides/places 200 66ms
+2026-10-16T07:56:00.184Z INFO  [http] 106.51.97.68 GET /api/auth/me 200 73ms
+2026-10-16T07:57:00.199Z INFO  [sms] sent otp to +919790123456
+2026-10-16T07:58:00.840Z DEBUG [db] pool acquired conn_id=40 wait=2ms
+2026-10-16T07:59:00.087Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-16T08:00:00.690Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=285bdc443ccb28d23a02357eca511228bd9e1785d599875c
+2026-10-16T08:01:00.233Z INFO  [http] 117.193.14.162 GET /static/drivers/suresh.jpg 200 19ms
+2026-10-16T08:02:00.847Z DEBUG [db] pool acquired conn_id=35 wait=3ms
+2026-10-16T08:03:00.034Z INFO  [http] 49.205.87.152 GET /api/auth/me 200 82ms
+2026-10-16T08:04:00.083Z DEBUG [db] pool acquired conn_id=50 wait=8ms
+2026-10-16T08:05:00.927Z INFO  [http] 10.20.4.12 GET /static/drivers/suresh.jpg 200 11ms
+2026-10-16T08:06:00.417Z INFO  [http] 10.20.4.11 GET /api/rides 200 70ms
+2026-10-16T08:07:00.722Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=e9c85e593b4f9a9cc3b953aa71b3830a13fcf93e3e3f13c9
+2026-10-16T08:08:00.016Z INFO  [http] 10.20.4.12 GET /api/rides/places 200 26ms
+2026-10-16T08:09:00.710Z INFO  [http] 117.193.149.41 GET /api/rides/estimate 200 58ms
+2026-10-16T08:10:00.101Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 91ms
+2026-10-16T08:11:00.738Z INFO  [ride] booked ride_id=1131 fare=248.00 method=cash
+2026-10-16T08:12:00.339Z INFO  [sms] sent otp to +919790123456
+2026-10-16T08:13:00.502Z INFO  [http] 106.51.247.146 GET /static/drivers/suresh.jpg 200 47ms
+2026-10-16T08:14:00.360Z INFO  [http] 117.193.127.166 GET /api/rides 200 11ms
+2026-10-16T08:15:00.692Z INFO  [http] 10.20.4.12 GET /api/feedback/search?q=cancel 200 87ms
+2026-10-16T08:16:00.171Z INFO  [http] 117.193.219.77 GET /api/rides/places 200 30ms
+2026-10-16T08:17:00.113Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 72ms
+2026-10-16T08:18:00.050Z INFO  [http] 106.51.207.190 GET /api/feedback/search?q=cancel 200 118ms
+2026-10-16T08:19:00.856Z INFO  [sms] sent otp to +919003344556
+2026-10-16T08:20:00.484Z WARN  [auth] login failed user=ananya.das@yahoo.in reason=bad_password
+2026-10-16T08:21:00.721Z INFO  [http] 10.20.4.11 GET /api/rides/places 200 91ms
+2026-10-16T08:22:00.146Z INFO  [auth] login ok user=sneha.p@gmail.com sid=4218bcf1986187d25fef061b71cae867d715976846b70cf3
+2026-10-16T08:23:00.722Z INFO  [http] 106.51.180.210 GET /api/rides/places 200 96ms
+2026-10-16T08:24:00.838Z INFO  [http] 10.20.4.11 GET /api/rides/places 200 95ms
+2026-10-16T08:25:00.243Z INFO  [http] 106.51.215.158 GET /api/auth/me 200 24ms
+2026-10-16T08:26:00.162Z INFO  [http] 117.193.153.73 GET /api/rides/estimate 200 75ms
+2026-10-16T08:27:00.954Z INFO  [http] 10.20.4.11 GET /api/rides 200 49ms
+2026-10-16T08:28:00.299Z DEBUG [db] pool acquired conn_id=45 wait=6ms
+2026-10-16T08:29:00.642Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-16T08:30:00.362Z INFO  [http] 10.20.4.12 GET /api/rides/estimate 200 97ms
+2026-10-16T08:31:00.555Z INFO  [http] 10.20.4.11 GET /static/drivers/suresh.jpg 200 78ms
+2026-10-16T08:32:00.790Z INFO  [http] 117.193.191.89 GET /static/drivers/suresh.jpg 200 25ms
+2026-10-16T08:33:00.662Z INFO  [http] 106.51.250.95 GET /api/feedback/search?q=cancel 200 37ms
+2026-10-16T08:34:00.512Z INFO  [http] 10.20.4.12 GET /api/rides/places 200 27ms
+2026-10-16T08:35:00.939Z INFO  [http] 49.205.171.115 GET /api/rides/estimate 200 114ms
+2026-10-16T08:36:00.519Z INFO  [http] 117.193.41.89 GET /api/feedback/search?q=cancel 200 43ms
+2026-10-16T08:37:00.907Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=ef94360cdf8cbe798edef4fd46bb741a7a8068bc162492eb
+2026-10-16T08:38:00.056Z INFO  [http] 117.193.58.113 GET /api/feedback/search?q=cancel 200 16ms
+2026-10-16T08:39:00.035Z INFO  [http] 49.205.16.240 GET /api/rides/estimate 200 15ms
+2026-10-16T08:40:00.556Z WARN  [auth] login failed user=sneha.p@gmail.com reason=bad_password
+2026-10-16T08:41:00.110Z INFO  [http] 117.193.162.109 GET /static/drivers/suresh.jpg 200 74ms
+2026-10-16T08:42:00.267Z INFO  [http] 106.51.2.222 GET /api/rides 200 39ms
+2026-10-16T08:43:00.478Z INFO  [http] 117.193.251.172 GET /static/drivers/suresh.jpg 200 94ms
+2026-10-16T08:44:00.781Z INFO  [http] 49.205.187.110 GET /api/rides 200 83ms
+2026-10-16T08:45:00.558Z INFO  [http] 106.51.74.143 GET /api/rides 200 19ms
+2026-10-16T08:46:00.975Z INFO  [http] 49.205.88.252 GET /api/rides/places 200 98ms
+2026-10-16T08:47:00.260Z INFO  [http] 106.51.127.53 GET /api/feedback/search?q=cancel 200 34ms
+2026-10-16T08:48:00.785Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-16T08:49:00.986Z INFO  [http] 117.193.178.142 GET /api/feedback/search?q=cancel 200 31ms
+2026-10-16T08:50:00.949Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=43044eccb50d2e3f7bd2d00c8addd4d99ad860fc3e98646b
+2026-10-16T08:51:00.274Z INFO  [http] 10.20.4.12 GET /api/feedback/search?q=cancel 200 44ms
+2026-10-16T08:52:00.575Z WARN  [auth] login failed user=priya.n@gmail.com reason=bad_password
+2026-10-16T08:53:00.867Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 45ms
+2026-10-16T08:54:00.117Z INFO  [sms] sent otp to +919830055667
+2026-10-16T08:55:00.863Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 49ms
+2026-10-16T08:56:00.762Z INFO  [http] 117.193.109.51 GET /api/auth/me 200 56ms
+2026-10-16T08:57:00.600Z INFO  [http] 106.51.63.205 GET /api/auth/me 200 38ms
+2026-10-16T08:58:00.898Z INFO  [http] 117.193.56.11 GET /api/auth/me 200 52ms
+2026-10-16T08:59:00.824Z WARN  [auth] login failed user=ananya.das@yahoo.in reason=bad_password
+2026-10-16T09:00:00.009Z INFO  [auth] login ok user=priya.n@gmail.com sid=49a44c6d9050ed56c13d0a836825153000f57584f71aaba5
+2026-10-16T09:01:00.483Z INFO  [http] 117.193.78.127 GET /static/drivers/suresh.jpg 200 54ms
+2026-10-16T09:02:00.738Z INFO  [http] 49.205.158.169 GET /api/feedback/search?q=cancel 200 54ms
+2026-10-16T09:03:00.360Z INFO  [ride] booked ride_id=1183 fare=520.00 method=upi
+2026-10-16T09:04:00.035Z INFO  [ride] booked ride_id=1184 fare=520.00 method=upi
+2026-10-16T09:05:00.340Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-16T09:06:00.763Z DEBUG [db] pool acquired conn_id=29 wait=2ms
+2026-10-16T09:07:00.350Z INFO  [http] 10.20.4.12 GET /static/drivers/suresh.jpg 200 22ms
+2026-10-16T09:08:00.874Z INFO  [http] 117.193.67.175 GET /static/drivers/suresh.jpg 200 113ms
+2026-10-16T09:09:00.442Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-16T09:10:00.774Z INFO  [http] 10.20.4.11 GET /api/rides/places 200 25ms
+2026-10-16T09:11:00.819Z INFO  [auth] login ok user=vikram.s@gmail.com sid=bf91007264fd531b8c2629e72ca0b568b55cdbb4f6c42c02
+2026-10-16T09:12:00.199Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-16T09:13:00.090Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 33ms
+2026-10-16T09:14:00.438Z DEBUG [db] pool acquired conn_id=24 wait=3ms
+2026-10-16T09:15:00.755Z INFO  [http] 49.205.199.224 GET /api/feedback/search?q=cancel 200 45ms
+2026-10-16T09:16:00.237Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 118ms
+2026-10-16T09:17:00.039Z INFO  [http] 49.205.207.90 GET /api/auth/me 200 65ms
+2026-10-16T09:18:00.720Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=1ce305461f49f9293942399d28ee4a2a33048f11ce2860e8
+2026-10-16T09:19:00.672Z INFO  [http] 10.20.4.12 GET /api/rides/places 200 118ms
+2026-10-17T09:20:00.457Z INFO  [auth] login ok user=priya.n@gmail.com sid=5d5100a0b0c77008eb5ca19cede29432457c4afbd9187952
+2026-10-17T09:21:00.196Z WARN  [auth] login failed user=sneha.p@gmail.com reason=bad_password
+2026-10-17T09:22:00.784Z INFO  [http] 106.51.109.83 GET /api/feedback/search?q=cancel 200 68ms
+2026-10-17T09:23:00.274Z INFO  [ride] booked ride_id=1203 fare=520.00 method=card
+2026-10-17T09:24:00.053Z INFO  [http] 49.205.229.134 GET /api/rides/estimate 200 89ms
+2026-10-17T09:25:00.138Z INFO  [http] 10.20.4.12 GET /api/rides/estimate 200 51ms
+2026-10-17T09:26:00.728Z INFO  [auth] login ok user=sneha.p@gmail.com sid=4c01f476fd06e7c6f1f4d44c1e17baae96f84b534da1df10
+2026-10-17T09:27:00.090Z INFO  [http] 10.20.4.11 GET /static/drivers/suresh.jpg 200 60ms
+2026-10-17T09:28:00.177Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 57ms
+2026-10-17T09:29:00.333Z INFO  [http] 49.205.105.79 GET /api/feedback/search?q=cancel 200 84ms
+2026-10-17T09:30:00.795Z INFO  [http] 10.20.4.12 GET /api/rides/estimate 200 83ms
+2026-10-17T09:31:00.644Z INFO  [http] 10.20.4.11 GET /api/rides 200 106ms
+2026-10-17T09:32:00.164Z INFO  [http] 49.205.36.230 GET /api/feedback/search?q=cancel 200 18ms
+2026-10-17T09:33:00.168Z WARN  [auth] login failed user=sneha.p@gmail.com reason=bad_password
+2026-10-17T09:34:00.704Z INFO  [http] 10.20.4.12 GET /api/rides/estimate 200 45ms
+2026-10-17T09:35:00.592Z INFO  [http] 10.20.4.12 GET /api/rides/estimate 200 85ms
+2026-10-17T09:36:00.231Z INFO  [http] 10.20.4.12 GET /api/feedback/search?q=cancel 200 70ms
+2026-10-17T09:37:00.541Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-17T09:38:00.344Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-17T09:39:00.410Z INFO  [http] 106.51.33.213 GET /api/rides/estimate 200 84ms
+2026-10-17T09:40:00.467Z INFO  [http] 10.20.4.12 GET /api/rides/places 200 64ms
+2026-10-17T09:41:00.627Z INFO  [http] 117.193.163.27 GET /api/rides/estimate 200 57ms
+2026-10-17T09:42:00.221Z INFO  [http] 10.20.4.12 GET /static/drivers/suresh.jpg 200 115ms
+2026-10-17T09:43:00.724Z INFO  [http] 106.51.42.189 GET /api/rides/estimate 200 26ms
+2026-10-17T09:44:00.777Z INFO  [http] 117.193.18.158 GET /api/rides/places 200 54ms
+2026-10-17T09:45:00.223Z INFO  [auth] login ok user=vikram.s@gmail.com sid=336ae93663f7eda56ffea7730351e8cf57b3c4f3c95188e2
+2026-10-17T09:46:00.135Z INFO  [http] 117.193.47.129 GET /api/auth/me 200 51ms
+2026-10-17T09:47:00.684Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=fd6588acd888f1b44e8e5454a9aa9d801391b445cf0ffa39
+2026-10-17T09:48:00.214Z INFO  [ride] booked ride_id=1228 fare=520.00 method=card
+2026-10-17T09:49:00.428Z INFO  [auth] login ok user=priya.n@gmail.com sid=a05957fcfc959f79c1f63eeffcc7f1ccf21fba0ad497503c
+2026-10-17T09:50:00.504Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 104ms
+2026-10-17T09:51:00.311Z INFO  [http] 106.51.65.87 GET /api/auth/me 200 69ms
+2026-10-17T09:52:00.372Z INFO  [ride] booked ride_id=1232 fare=135.00 method=upi
+2026-10-17T09:53:00.629Z DEBUG [db] pool acquired conn_id=24 wait=4ms
+2026-10-17T09:54:00.325Z DEBUG [db] pool acquired conn_id=42 wait=6ms
+2026-10-17T09:55:00.062Z INFO  [http] 117.193.47.204 GET /api/rides/estimate 200 18ms
+2026-10-17T09:56:00.693Z INFO  [http] 106.51.118.7 GET /api/auth/me 200 111ms
+2026-10-17T09:57:00.285Z INFO  [http] 49.205.91.254 GET /static/drivers/suresh.jpg 200 107ms
+2026-10-17T09:58:00.767Z INFO  [auth] login ok user=vikram.s@gmail.com sid=14df38cf71e1351acda4a8bf86075e24e8b5cfa812094e62
+2026-10-17T09:59:00.420Z INFO  [http] 106.51.157.100 GET /api/rides/estimate 200 45ms
+2026-10-17T10:00:00.724Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-17T10:01:00.097Z INFO  [ride] booked ride_id=1241 fare=370.00 method=card
+2026-10-17T10:02:00.836Z INFO  [http] 106.51.8.111 GET /api/rides/places 200 13ms
+2026-10-17T10:03:00.234Z INFO  [auth] login ok user=priya.n@gmail.com sid=790999b52f7fa1f938dadde9e8fc34655d2bcb7878b741eb
+2026-10-17T10:04:00.859Z INFO  [http] 49.205.140.156 GET /static/drivers/suresh.jpg 200 47ms
+2026-10-17T10:05:00.352Z WARN  [auth] login failed user=priya.n@gmail.com reason=bad_password
+2026-10-17T10:06:00.149Z INFO  [http] 49.205.225.220 GET /static/drivers/suresh.jpg 200 36ms
+2026-10-17T10:07:00.822Z INFO  [http] 106.51.61.248 GET /api/auth/me 200 117ms
+2026-10-17T10:08:00.514Z INFO  [http] 106.51.13.51 GET /static/drivers/suresh.jpg 200 68ms
+2026-10-17T10:09:00.912Z INFO  [http] 106.51.117.205 GET /static/drivers/suresh.jpg 200 80ms
+2026-10-17T10:10:00.041Z INFO  [http] 10.20.4.11 GET /static/drivers/suresh.jpg 200 99ms
+2026-10-17T10:11:00.797Z INFO  [http] 106.51.78.121 GET /api/rides/places 200 24ms
+2026-10-17T10:12:00.582Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-17T10:13:00.536Z DEBUG [db] pool acquired conn_id=80 wait=3ms
+2026-10-17T10:14:00.253Z INFO  [auth] login ok user=vikram.s@gmail.com sid=adef58c8d8ad2fbb25f5e237415e17d91250fcacd5aad82a
+2026-10-17T10:15:00.083Z INFO  [http] 117.193.23.114 GET /api/feedback/search?q=cancel 200 41ms
+2026-10-17T10:16:00.003Z DEBUG [db] pool acquired conn_id=48 wait=5ms
+2026-10-17T10:17:00.749Z INFO  [http] 117.193.219.50 GET /static/drivers/suresh.jpg 200 98ms
+2026-10-17T10:18:00.767Z INFO  [http] 117.193.142.76 GET /api/rides/estimate 200 23ms
+2026-10-17T10:19:00.290Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 33ms
+2026-10-17T10:20:00.427Z INFO  [http] 117.193.34.144 GET /api/feedback/search?q=cancel 200 107ms
+2026-10-17T10:21:00.177Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-17T10:22:00.556Z INFO  [http] 117.193.54.198 GET /api/feedback/search?q=cancel 200 73ms
+2026-10-17T10:23:00.047Z INFO  [auth] login ok user=sneha.p@gmail.com sid=6d02a87c34c921ba99dff3345dc06dba26995cfbeb3d9d07
+2026-10-17T10:24:00.031Z INFO  [ride] booked ride_id=1264 fare=370.00 method=cash
+2026-10-17T10:25:00.419Z INFO  [sms] sent otp to +919790123456
+2026-10-17T10:26:00.244Z INFO  [http] 10.20.4.11 GET /api/rides/places 200 27ms
+2026-10-17T10:27:00.996Z WARN  [auth] login failed user=sneha.p@gmail.com reason=bad_password
+2026-10-17T10:28:00.991Z INFO  [http] 10.20.4.11 GET /api/rides 200 37ms
+2026-10-17T10:29:00.863Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-17T10:30:00.523Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 88ms
+2026-10-17T10:31:00.692Z INFO  [http] 49.205.185.59 GET /api/feedback/search?q=cancel 200 72ms
+2026-10-17T10:32:00.703Z INFO  [sms] sent otp to +919003344556
+2026-10-17T10:33:00.281Z INFO  [http] 49.205.70.206 GET /static/drivers/suresh.jpg 200 35ms
+2026-10-17T10:34:00.031Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-17T10:35:00.366Z WARN  [auth] login failed user=vikram.s@gmail.com reason=bad_password
+2026-10-17T10:36:00.442Z INFO  [ride] booked ride_id=1276 fare=135.00 method=cash
+2026-10-17T10:37:00.588Z INFO  [http] 10.20.4.12 GET /static/drivers/suresh.jpg 200 14ms
+2026-10-17T10:38:00.000Z INFO  [http] 106.51.119.87 GET /api/rides/places 200 82ms
+2026-10-17T10:39:00.649Z INFO  [http] 106.51.104.243 GET /api/rides/estimate 200 114ms
+2026-10-17T10:40:00.741Z INFO  [http] 10.20.4.12 GET /api/rides/places 200 71ms
+2026-10-17T10:41:00.333Z INFO  [sms] sent otp to +919003344556
+2026-10-17T10:42:00.979Z INFO  [http] 10.20.4.12 GET /api/rides 200 74ms
+2026-10-17T10:43:00.137Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-17T10:44:00.770Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=f396a41ffcfc8ef9ff34bc0a77d1dd865936b3ac13aa02a5
+2026-10-17T10:45:00.709Z INFO  [ride] booked ride_id=1285 fare=135.00 method=cash
+2026-10-17T10:46:00.835Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-17T10:47:00.585Z INFO  [ride] booked ride_id=1287 fare=135.00 method=cash
+2026-10-17T10:48:00.090Z INFO  [auth] login ok user=vikram.s@gmail.com sid=734a309516d1c5f7e905c5a92aff9a68bb07e72dabec63e8
+2026-10-17T10:49:00.061Z INFO  [ride] booked ride_id=1289 fare=520.00 method=card
+2026-10-17T10:50:00.002Z INFO  [http] 117.193.163.157 GET /api/rides/estimate 200 112ms
+2026-10-17T10:51:00.700Z INFO  [http] 117.193.41.235 GET /api/rides/places 200 59ms
+2026-10-17T10:52:00.785Z DEBUG [db] pool acquired conn_id=72 wait=7ms
+2026-10-17T10:53:00.293Z INFO  [http] 10.20.4.11 GET /static/drivers/suresh.jpg 200 96ms
+2026-10-17T10:54:00.392Z WARN  [auth] login failed user=sneha.p@gmail.com reason=bad_password
+2026-10-17T10:55:00.630Z INFO  [http] 10.20.4.11 GET /api/rides/places 200 18ms
+2026-10-17T10:56:00.931Z INFO  [http] 106.51.53.125 GET /static/drivers/suresh.jpg 200 37ms
+2026-10-17T10:57:00.704Z INFO  [http] 117.193.211.94 GET /api/rides 200 87ms
+2026-10-17T10:58:00.750Z INFO  [http] 106.51.244.177 GET /api/rides/estimate 200 96ms
+2026-10-17T10:59:00.278Z INFO  [http] 117.193.146.243 GET /api/feedback/search?q=cancel 200 90ms
+2026-10-18T11:00:00.978Z INFO  [http] 117.193.18.61 GET /api/rides/estimate 200 15ms
+2026-10-18T11:01:00.937Z INFO  [http] 10.20.4.12 GET /api/feedback/search?q=cancel 200 51ms
+2026-10-18T11:02:00.704Z DEBUG [db] pool acquired conn_id=29 wait=7ms
+2026-10-18T11:03:00.295Z INFO  [sms] sent otp to +919003344556
+2026-10-18T11:04:00.274Z INFO  [http] 106.51.136.176 GET /api/rides/places 200 117ms
+2026-10-18T11:05:00.497Z INFO  [http] 117.193.125.43 GET /static/drivers/suresh.jpg 200 30ms
+2026-10-18T11:06:00.602Z INFO  [http] 106.51.14.177 GET /api/rides/estimate 200 71ms
+2026-10-18T11:07:00.580Z WARN  [auth] login failed user=sneha.p@gmail.com reason=bad_password
+2026-10-18T11:08:00.310Z INFO  [http] 10.20.4.12 GET /api/rides 200 27ms
+2026-10-18T11:09:00.387Z DEBUG [db] pool acquired conn_id=48 wait=4ms
+2026-10-18T11:10:00.345Z INFO  [http] 106.51.241.86 GET /api/auth/me 200 76ms
+2026-10-18T11:11:00.143Z INFO  [http] 106.51.58.60 GET /api/rides/estimate 200 13ms
+2026-10-18T11:12:00.212Z INFO  [http] 49.205.80.49 GET /api/rides/estimate 200 29ms
+2026-10-18T11:13:00.021Z DEBUG [db] pool acquired conn_id=93 wait=0ms
+2026-10-18T11:14:00.405Z INFO  [sms] sent otp to +919830055667
+2026-10-18T11:15:00.953Z INFO  [http] 117.193.174.41 GET /api/feedback/search?q=cancel 200 10ms
+2026-10-18T11:16:00.992Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=fd226733f6df8d22e84a83300a526fb2cf45bb76bdc740b0
+2026-10-18T11:17:00.547Z INFO  [http] 117.193.129.217 GET /api/rides/estimate 200 5ms
+2026-10-18T11:18:00.971Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=7f820bdf12c6b77cb5d950519746620fefd72a3728c5984b
+2026-10-18T11:19:00.831Z INFO  [sms] sent otp to +919830055667
+2026-10-18T11:20:00.738Z INFO  [http] 49.205.47.29 GET /api/rides 200 10ms
+2026-10-18T11:21:00.738Z WARN  [auth] login failed user=ananya.das@yahoo.in reason=bad_password
+2026-10-18T11:22:00.800Z INFO  [http] 106.51.67.202 GET /api/auth/me 200 73ms
+2026-10-18T11:23:00.371Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 25ms
+2026-10-18T11:24:00.440Z INFO  [ride] booked ride_id=1324 fare=248.00 method=card
+2026-10-18T11:25:00.222Z INFO  [auth] login ok user=priya.n@gmail.com sid=5caa6903c2e13e4876e2f3640eb3b3b49bd649366f6bac68
+2026-10-18T11:26:00.382Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 64ms
+2026-10-18T11:27:00.193Z INFO  [ride] booked ride_id=1327 fare=248.00 method=cash
+2026-10-18T11:28:00.495Z INFO  [http] 10.20.4.12 GET /api/rides/places 200 64ms
+2026-10-18T11:29:00.628Z INFO  [http] 106.51.173.133 GET /api/auth/me 200 41ms
+2026-10-18T11:30:00.663Z DEBUG [db] pool acquired conn_id=51 wait=3ms
+2026-10-18T11:31:00.416Z INFO  [auth] login ok user=vikram.s@gmail.com sid=e40a7db26e80828b58010271839cba0a73a23bc7c804fe77
+2026-10-18T11:32:00.711Z DEBUG [db] pool acquired conn_id=17 wait=4ms
+2026-10-18T11:33:00.791Z INFO  [http] 10.20.4.12 GET /api/feedback/search?q=cancel 200 66ms
+2026-10-18T11:34:00.828Z INFO  [http] 117.193.173.200 GET /api/rides 200 84ms
+2026-10-18T11:35:00.415Z INFO  [http] 117.193.78.83 GET /api/rides 200 24ms
+2026-10-18T11:36:00.911Z INFO  [sms] sent otp to +919830055667
+2026-10-18T11:37:00.142Z INFO  [http] 106.51.11.207 GET /api/rides/places 200 40ms
+2026-10-18T11:38:00.964Z INFO  [http] 106.51.56.186 GET /api/feedback/search?q=cancel 200 69ms
+2026-10-18T11:39:00.727Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 53ms
+2026-10-18T11:40:00.921Z INFO  [sms] sent otp to +919830055667
+2026-10-18T11:41:00.355Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 65ms
+2026-10-18T11:42:00.238Z INFO  [ride] booked ride_id=1342 fare=135.00 method=upi
+2026-10-18T11:43:00.458Z INFO  [http] 117.193.226.48 GET /static/drivers/suresh.jpg 200 81ms
+2026-10-18T11:44:00.117Z INFO  [ride] booked ride_id=1344 fare=520.00 method=card
+2026-10-18T11:45:00.169Z INFO  [auth] login ok user=vikram.s@gmail.com sid=d9e3dae144f9d4e0438b02a373dc84be6b30da4cde6cfc71
+2026-10-18T11:46:00.002Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 13ms
+2026-10-18T11:47:00.834Z INFO  [http] 117.193.166.120 GET /static/drivers/suresh.jpg 200 102ms
+2026-10-18T11:48:00.017Z INFO  [sms] sent otp to +919790123456
+2026-10-18T11:49:00.440Z DEBUG [db] pool acquired conn_id=33 wait=1ms
+2026-10-18T11:50:00.642Z INFO  [http] 10.20.4.11 GET /api/rides/places 200 83ms
+2026-10-18T11:51:00.966Z INFO  [http] 106.51.200.86 GET /api/rides/places 200 105ms
+2026-10-18T11:52:00.763Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-18T11:53:00.035Z INFO  [http] 117.193.71.12 GET /api/rides 200 68ms
+2026-10-18T11:54:00.433Z INFO  [http] 106.51.232.83 GET /api/feedback/search?q=cancel 200 4ms
+2026-10-18T11:55:00.208Z INFO  [http] 106.51.248.84 GET /api/auth/me 200 6ms
+2026-10-18T11:56:00.945Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 49ms
+2026-10-18T11:57:00.310Z INFO  [http] 49.205.143.120 GET /api/feedback/search?q=cancel 200 51ms
+2026-10-18T11:58:00.385Z INFO  [http] 106.51.42.115 GET /api/rides/places 200 49ms
+2026-10-18T11:59:00.871Z INFO  [http] 49.205.138.202 GET /api/rides/estimate 200 19ms
+2026-10-18T12:00:00.789Z INFO  [ride] booked ride_id=1360 fare=248.00 method=card
+2026-10-18T12:01:00.892Z INFO  [http] 117.193.252.78 GET /api/rides/estimate 200 113ms
+2026-10-18T12:02:00.535Z INFO  [http] 49.205.253.69 GET /api/rides/estimate 200 115ms
+2026-10-18T12:03:00.121Z DEBUG [db] pool acquired conn_id=10 wait=7ms
+2026-10-18T12:04:00.231Z DEBUG [db] pool acquired conn_id=30 wait=2ms
+2026-10-18T12:05:00.531Z INFO  [http] 106.51.244.181 GET /api/feedback/search?q=cancel 200 96ms
+2026-10-18T12:06:00.215Z WARN  [auth] login failed user=vikram.s@gmail.com reason=bad_password
+2026-10-18T12:07:00.138Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 45ms
+2026-10-18T12:08:00.856Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=3c98cb3a211020e944ac95c06419147ad68c78e2a7929949
+2026-10-18T12:09:00.926Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=01885da1a62c813852c560d7b0b0efd707f4859fe70e1e76
+2026-10-18T12:10:00.562Z INFO  [http] 10.20.4.12 GET /static/drivers/suresh.jpg 200 99ms
+2026-10-18T12:11:00.583Z WARN  [auth] login failed user=ananya.das@yahoo.in reason=bad_password
+2026-10-18T12:12:00.590Z INFO  [http] 10.20.4.11 GET /api/auth/me 200 111ms
+2026-10-18T12:13:00.294Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 14ms
+2026-10-18T12:14:00.671Z INFO  [sms] sent otp to +919790123456
+2026-10-18T12:15:00.012Z INFO  [sms] sent otp to +919830055667
+2026-10-18T12:16:00.479Z INFO  [http] 117.193.54.137 GET /api/rides 200 45ms
+2026-10-18T12:17:00.510Z INFO  [http] 49.205.143.39 GET /api/rides/estimate 200 18ms
+2026-10-18T12:18:00.880Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=2e4edbfe3ab64479efb26439e49a0534e470694b3dbdab3b
+2026-10-18T12:19:00.597Z INFO  [http] 49.205.1.185 GET /api/rides/estimate 200 28ms
+2026-10-18T12:20:00.194Z INFO  [ride] booked ride_id=1380 fare=370.00 method=upi
+2026-10-18T12:21:00.356Z INFO  [http] 49.205.124.104 GET /api/auth/me 200 61ms
+2026-10-18T12:22:00.557Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 71ms
+2026-10-18T12:23:00.810Z INFO  [http] 49.205.211.10 GET /api/rides/places 200 23ms
+2026-10-18T12:24:00.117Z INFO  [http] 49.205.70.139 GET /api/rides/estimate 200 10ms
+2026-10-18T12:25:00.534Z INFO  [http] 106.51.250.120 GET /api/feedback/search?q=cancel 200 14ms
+2026-10-18T12:26:00.997Z INFO  [http] 10.20.4.12 GET /api/rides/estimate 200 116ms
+2026-10-18T12:27:00.177Z INFO  [http] 49.205.151.44 GET /api/rides/places 200 37ms
+2026-10-18T12:28:00.993Z INFO  [http] 106.51.56.86 GET /api/rides/estimate 200 68ms
+2026-10-18T12:29:00.522Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 56ms
+2026-10-18T12:30:00.289Z INFO  [auth] login ok user=vikram.s@gmail.com sid=b9787a7659c4126674936c9ed0078e2bde1cc9cfcfba8c5b
+2026-10-18T12:31:00.134Z INFO  [http] 106.51.130.17 GET /api/auth/me 200 25ms
+2026-10-18T12:32:00.731Z INFO  [http] 117.193.102.242 GET /api/rides 200 81ms
+2026-10-18T12:33:00.473Z INFO  [http] 49.205.150.233 GET /api/rides/estimate 200 24ms
+2026-10-18T12:34:00.627Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 17ms
+2026-10-18T12:35:00.808Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 82ms
+2026-10-18T12:36:00.533Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 51ms
+2026-10-18T12:37:00.958Z WARN  [auth] login failed user=vikram.s@gmail.com reason=bad_password
+2026-10-18T12:38:00.238Z INFO  [http] 10.20.4.11 GET /api/auth/me 200 79ms
+2026-10-18T12:39:00.319Z INFO  [http] 106.51.89.133 GET /api/auth/me 200 85ms
+2026-10-19T12:40:00.119Z INFO  [http] 117.193.19.72 GET /api/rides/places 200 23ms
+2026-10-19T12:41:00.920Z INFO  [http] 10.20.4.12 GET /api/rides 200 117ms
+2026-10-19T12:42:00.644Z INFO  [http] 10.20.4.12 GET /api/rides/places 200 6ms
+2026-10-19T12:43:00.666Z DEBUG [db] pool acquired conn_id=92 wait=7ms
+2026-10-19T12:44:00.217Z INFO  [sms] sent otp to +919003344556
+2026-10-19T12:45:00.714Z INFO  [auth] login ok user=vikram.s@gmail.com sid=0290c87a9f59295e68b8c4d9540e02c186070ceb78fb5550
+2026-10-19T12:46:00.138Z INFO  [http] 10.20.4.11 GET /api/auth/me 200 107ms
+2026-10-19T12:47:00.522Z INFO  [http] 49.205.161.44 GET /api/rides/estimate 200 38ms
+2026-10-19T12:48:00.150Z INFO  [auth] login ok user=sneha.p@gmail.com sid=bd935d2f7116436d93b9fca0b7179569a41d1fa4e4fccfc7
+2026-10-19T12:49:00.257Z INFO  [http] 106.51.6.205 GET /api/rides/estimate 200 84ms
+2026-10-19T12:50:00.439Z INFO  [http] 49.205.217.83 GET /api/rides 200 52ms
+2026-10-19T12:51:00.225Z INFO  [auth] login ok user=priya.n@gmail.com sid=1e515047c4d78c0904d34462db44194334e51ea97343643e
+2026-10-19T12:52:00.706Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-19T12:53:00.021Z INFO  [http] 10.20.4.12 GET /api/feedback/search?q=cancel 200 38ms
+2026-10-19T12:54:00.483Z INFO  [http] 106.51.146.101 GET /api/rides/estimate 200 107ms
+2026-10-19T12:55:00.163Z INFO  [http] 117.193.169.40 GET /api/rides 200 40ms
+2026-10-19T12:56:00.175Z INFO  [http] 49.205.54.145 GET /api/auth/me 200 20ms
+2026-10-19T12:57:00.063Z WARN  [auth] login failed user=priya.n@gmail.com reason=bad_password
+2026-10-19T12:58:00.718Z INFO  [http] 117.193.196.89 GET /api/feedback/search?q=cancel 200 73ms
+2026-10-19T12:59:00.088Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-19T13:00:00.117Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 49ms
+2026-10-19T13:01:00.401Z INFO  [http] 49.205.79.217 GET /api/rides/estimate 200 114ms
+2026-10-19T13:02:00.694Z INFO  [http] 10.20.4.11 GET /api/rides 200 100ms
+2026-10-19T13:03:00.828Z INFO  [auth] login ok user=priya.n@gmail.com sid=2e084e595e5307a2d35136d805a57da8461377cb9262f8e6
+2026-10-19T13:04:00.592Z WARN  [auth] login failed user=priya.n@gmail.com reason=bad_password
+2026-10-19T13:05:00.229Z INFO  [sms] sent otp to +919830055667
+2026-10-19T13:06:00.486Z INFO  [http] 106.51.27.37 GET /api/rides/estimate 200 88ms
+2026-10-19T13:07:00.738Z INFO  [http] 10.20.4.11 GET /api/auth/me 200 89ms
+2026-10-19T13:08:00.018Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 107ms
+2026-10-19T13:09:00.637Z INFO  [http] 49.205.141.228 GET /api/auth/me 200 71ms
+2026-10-19T13:10:00.715Z DEBUG [db] pool acquired conn_id=13 wait=5ms
+2026-10-19T13:11:00.062Z INFO  [http] 10.20.4.12 GET /api/rides/estimate 200 49ms
+2026-10-19T13:12:00.770Z INFO  [http] 10.20.4.11 GET /api/auth/me 200 5ms
+2026-10-19T13:13:00.205Z INFO  [auth] login ok user=sneha.p@gmail.com sid=f1b269d9e12987cfd82dac9f3603b49bb70c4f3ef43f2b64
+2026-10-19T13:14:00.812Z DEBUG [db] pool acquired conn_id=78 wait=2ms
+2026-10-19T13:15:00.330Z INFO  [http] 10.20.4.11 GET /api/auth/me 200 67ms
+2026-10-19T13:16:00.216Z INFO  [http] 10.20.4.12 GET /api/feedback/search?q=cancel 200 118ms
+2026-10-19T13:17:00.322Z INFO  [http] 49.205.89.190 GET /api/auth/me 200 14ms
+2026-10-19T13:18:00.108Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=394c06f4e2202be267d0a9981cc9f663ec8ed9dd3509c933
+2026-10-19T13:19:00.038Z INFO  [http] 117.193.115.175 GET /static/drivers/suresh.jpg 200 73ms
+2026-10-19T13:20:00.310Z INFO  [auth] login ok user=priya.n@gmail.com sid=db2475d71f811aca15f154bd3e1e8b2f6b9b4e407b98e3f0
+2026-10-19T13:21:00.972Z DEBUG [db] pool acquired conn_id=15 wait=5ms
+2026-10-19T13:22:00.550Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=e58321013a9fcd444555d8787228bf6609ada91e735e4ee4
+2026-10-19T13:23:00.220Z DEBUG [db] pool acquired conn_id=29 wait=1ms
+2026-10-19T13:24:00.593Z INFO  [http] 49.205.183.199 GET /api/feedback/search?q=cancel 200 65ms
+2026-10-19T13:25:00.638Z INFO  [http] 106.51.196.171 GET /api/rides/estimate 200 15ms
+2026-10-19T13:26:00.333Z INFO  [http] 117.193.132.43 GET /api/rides/places 200 85ms
+2026-10-19T13:27:00.272Z INFO  [ride] booked ride_id=1447 fare=248.00 method=upi
+2026-10-19T13:28:00.666Z INFO  [http] 117.193.54.14 GET /api/rides/places 200 44ms
+2026-10-19T13:29:00.380Z INFO  [sms] sent otp to +919830055667
+2026-10-19T13:30:00.438Z INFO  [sms] sent otp to +919830055667
+2026-10-19T13:31:00.907Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=9a82105d502c2123511d6afc1ba202fa5dad47cb3b22d6a6
+2026-10-19T13:32:00.336Z INFO  [http] 10.20.4.12 GET /api/rides/estimate 200 112ms
+2026-10-19T13:33:00.257Z WARN  [auth] login failed user=sneha.p@gmail.com reason=bad_password
+2026-10-19T13:34:00.285Z WARN  [auth] login failed user=priya.n@gmail.com reason=bad_password
+2026-10-19T13:35:00.462Z INFO  [ride] booked ride_id=1455 fare=520.00 method=cash
+2026-10-19T13:36:00.386Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=54aac80f84039732f702601c6f532783e9ac282bdb0239bf
+2026-10-19T13:37:00.767Z INFO  [http] 117.193.9.25 GET /api/rides/estimate 200 116ms
+2026-10-19T13:38:00.681Z INFO  [http] 106.51.209.238 GET /api/rides/estimate 200 104ms
+2026-10-19T13:39:00.955Z INFO  [http] 49.205.68.173 GET /api/rides 200 46ms
+2026-10-19T13:40:00.388Z INFO  [http] 117.193.3.59 GET /api/rides/places 200 66ms
+2026-10-19T13:41:00.406Z INFO  [http] 49.205.59.75 GET /api/rides 200 112ms
+2026-10-19T13:42:00.516Z INFO  [http] 117.193.81.171 GET /api/rides 200 54ms
+2026-10-19T13:43:00.375Z DEBUG [db] pool acquired conn_id=32 wait=4ms
+2026-10-19T13:44:00.653Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-19T13:45:00.509Z INFO  [ride] booked ride_id=1465 fare=135.00 method=upi
+2026-10-19T13:46:00.587Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-19T13:47:00.464Z INFO  [http] 49.205.95.188 GET /static/drivers/suresh.jpg 200 73ms
+2026-10-19T13:48:00.008Z INFO  [http] 10.20.4.11 GET /api/rides 200 74ms
+2026-10-19T13:49:00.033Z INFO  [sms] sent otp to +919790123456
+2026-10-19T13:50:00.832Z DEBUG [db] pool acquired conn_id=11 wait=3ms
+2026-10-19T13:51:00.950Z INFO  [http] 117.193.249.156 GET /api/feedback/search?q=cancel 200 30ms
+2026-10-19T13:52:00.919Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-19T13:53:00.467Z INFO  [http] 106.51.217.42 GET /api/rides/places 200 85ms
+2026-10-19T13:54:00.904Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 95ms
+2026-10-19T13:55:00.273Z INFO  [http] 10.20.4.12 GET /api/rides 200 64ms
+2026-10-19T13:56:00.836Z INFO  [http] 49.205.168.227 GET /static/drivers/suresh.jpg 200 64ms
+2026-10-19T13:57:00.627Z INFO  [http] 106.51.204.221 GET /api/rides/places 200 14ms
+2026-10-19T13:58:00.824Z INFO  [http] 10.20.4.11 GET /api/rides 200 95ms
+2026-10-19T13:59:00.716Z INFO  [ride] booked ride_id=1479 fare=370.00 method=card
+2026-10-19T14:00:00.046Z INFO  [http] 106.51.171.158 GET /api/rides/estimate 200 4ms
+2026-10-19T14:01:00.908Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-19T14:02:00.742Z INFO  [http] 106.51.26.210 GET /api/rides/places 200 100ms
+2026-10-19T14:03:00.289Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=ee5e907eab61b0013b4c5b826cfa13aeb82e0b44d2a3e141
+2026-10-19T14:04:00.409Z INFO  [http] 10.20.4.11 GET /api/auth/me 200 118ms
+2026-10-19T14:05:00.643Z INFO  [auth] login ok user=vikram.s@gmail.com sid=73807bf2f5d61a9d9fe7f86ef67fada932654153d7cfbbf2
+2026-10-19T14:06:00.270Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=64b82ea319152e8771cb1e788a1f33b1849253919ae01d06
+2026-10-19T14:07:00.006Z INFO  [http] 10.20.4.12 GET /api/rides 200 99ms
+2026-10-19T14:08:00.459Z INFO  [http] 106.51.57.160 GET /api/auth/me 200 28ms
+2026-10-19T14:09:00.340Z INFO  [http] 117.193.65.218 GET /api/rides/estimate 200 8ms
+2026-10-19T14:10:00.074Z INFO  [ride] booked ride_id=1490 fare=370.00 method=cash
+2026-10-19T14:11:00.285Z INFO  [http] 117.193.67.238 GET /static/drivers/suresh.jpg 200 17ms
+2026-10-19T14:12:00.257Z INFO  [sms] sent otp to +919003344556
+2026-10-19T14:13:00.071Z INFO  [http] 117.193.70.201 GET /api/rides/places 200 28ms
+2026-10-19T14:14:00.793Z INFO  [http] 10.20.4.12 GET /static/drivers/suresh.jpg 200 19ms
+2026-10-19T14:15:00.504Z INFO  [http] 117.193.133.93 GET /api/rides 200 32ms
+2026-10-19T14:16:00.393Z WARN  [auth] login failed user=sneha.p@gmail.com reason=bad_password
+2026-10-19T14:17:00.828Z INFO  [http] 117.193.174.226 GET /static/drivers/suresh.jpg 200 15ms
+2026-10-19T14:18:00.026Z INFO  [http] 49.205.165.120 GET /api/rides/places 200 66ms
+2026-10-19T14:19:00.564Z INFO  [http] 10.20.4.11 GET /static/drivers/suresh.jpg 200 108ms
+2026-10-20T14:20:00.852Z INFO  [http] 106.51.135.174 GET /api/rides 200 48ms
+2026-10-20T14:21:00.254Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=13395b78fd4217688217fa0102af4fec3f1edd1e41b94d8b
+2026-10-20T14:22:00.423Z INFO  [http] 106.51.22.224 GET /static/drivers/suresh.jpg 200 67ms
+2026-10-20T14:23:00.795Z INFO  [http] 49.205.123.110 GET /api/feedback/search?q=cancel 200 39ms
+2026-10-20T14:24:00.706Z INFO  [http] 49.205.2.199 GET /api/rides/places 200 41ms
+2026-10-20T14:25:00.530Z INFO  [http] 117.193.39.123 GET /api/auth/me 200 66ms
+2026-10-20T14:26:00.174Z INFO  [http] 106.51.126.170 GET /api/rides 200 6ms
+2026-10-20T14:27:00.945Z INFO  [http] 10.20.4.12 GET /api/rides/places 200 64ms
+2026-10-20T14:28:00.789Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-20T14:29:00.983Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 60ms
+2026-10-20T14:30:00.833Z INFO  [http] 106.51.213.77 GET /api/feedback/search?q=cancel 200 99ms
+2026-10-20T14:31:00.856Z INFO  [ride] booked ride_id=1511 fare=135.00 method=upi
+2026-10-20T14:32:00.455Z INFO  [http] 106.51.32.32 GET /api/feedback/search?q=cancel 200 34ms
+2026-10-20T14:33:00.872Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 98ms
+2026-10-20T14:34:00.586Z INFO  [http] 10.20.4.12 GET /api/rides/places 200 44ms
+2026-10-20T14:35:00.781Z INFO  [http] 49.205.227.162 GET /api/auth/me 200 34ms
+2026-10-20T14:36:00.113Z INFO  [sms] sent otp to +919790123456
+2026-10-20T14:37:00.244Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 41ms
+2026-10-20T14:38:00.469Z INFO  [http] 117.193.247.232 GET /api/rides/places 200 59ms
+2026-10-20T14:39:00.579Z DEBUG [auth] login payload {"username":"rahul.iyer@outlook.com","password":"Ride2024!"}
+2026-10-20T14:40:00.018Z WARN  [auth] login failed user=ananya.das@yahoo.in reason=bad_password
+2026-10-20T14:41:00.287Z INFO  [auth] login ok user=priya.n@gmail.com sid=077c177cac46ce0e34720859e117c74925dc70c0644b5293
+2026-10-20T14:42:00.214Z DEBUG [db] pool acquired conn_id=81 wait=5ms
+2026-10-20T14:43:00.884Z INFO  [http] 49.205.235.53 GET /api/auth/me 200 86ms
+2026-10-20T14:44:00.574Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=46a611ee067e48d529f2a32b34f36e6bcb54100a7042c807
+2026-10-20T14:45:00.515Z INFO  [http] 49.205.160.77 GET /api/auth/me 200 15ms
+2026-10-20T14:46:00.177Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-20T14:47:00.714Z INFO  [http] 106.51.47.2 GET /api/rides/estimate 200 103ms
+2026-10-20T14:48:00.782Z INFO  [http] 49.205.176.121 GET /static/drivers/suresh.jpg 200 59ms
+2026-10-20T14:49:00.671Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 75ms
+2026-10-20T14:50:00.862Z INFO  [auth] login ok user=priya.n@gmail.com sid=031fbe158eeb39f6f930b198a2f7a5f7a4eda1496d36a511
+2026-10-20T14:51:00.812Z INFO  [http] 10.20.4.11 GET /api/rides/estimate 200 55ms
+2026-10-20T14:52:00.192Z INFO  [ride] booked ride_id=1532 fare=520.00 method=cash
+2026-10-20T14:53:00.365Z INFO  [http] 10.20.4.11 GET /api/rides 200 17ms
+2026-10-20T14:54:00.827Z INFO  [http] 106.51.7.222 GET /api/feedback/search?q=cancel 200 62ms
+2026-10-20T14:55:00.160Z INFO  [http] 10.20.4.11 GET /api/feedback/search?q=cancel 200 38ms
+2026-10-20T14:56:00.636Z INFO  [http] 106.51.60.107 GET /api/auth/me 200 9ms
+2026-10-20T14:57:00.488Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 39ms
+2026-10-20T14:58:00.040Z INFO  [http] 106.51.209.92 GET /api/feedback/search?q=cancel 200 65ms
+2026-10-20T14:59:00.305Z INFO  [http] 49.205.54.32 GET /static/drivers/suresh.jpg 200 54ms
+2026-10-20T15:00:00.096Z INFO  [sms] sent otp to +919830055667
+2026-10-20T15:01:00.262Z INFO  [http] 117.193.124.58 GET /static/drivers/suresh.jpg 200 19ms
+2026-10-20T15:02:00.223Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=4ea6b8378240a2a2355d584bea7843ac2a9a17bef502a3ed
+2026-10-20T15:03:00.553Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=9f9eb3056265bdaae2127127e80477de846d70b689d71236
+2026-10-20T15:04:00.950Z INFO  [http] 106.51.247.147 GET /api/rides/estimate 200 43ms
+2026-10-20T15:05:00.799Z INFO  [http] 106.51.244.11 GET /api/rides 200 66ms
+2026-10-20T15:06:00.558Z INFO  [http] 106.51.159.116 GET /api/feedback/search?q=cancel 200 80ms
+2026-10-20T15:07:00.751Z INFO  [http] 117.193.157.243 GET /api/rides 200 58ms
+2026-10-20T15:08:00.235Z INFO  [sms] sent otp to +919003344556
+2026-10-20T15:09:00.939Z INFO  [http] 49.205.8.153 GET /api/auth/me 200 97ms
+2026-10-20T15:10:00.582Z DEBUG [db] pool acquired conn_id=65 wait=6ms
+2026-10-20T15:11:00.596Z INFO  [http] 117.193.182.220 GET /api/auth/me 200 113ms
+2026-10-20T15:12:00.312Z INFO  [http] 10.20.4.12 GET /api/rides 200 64ms
+2026-10-20T15:13:00.508Z INFO  [sms] sent otp to +919830055667
+2026-10-20T15:14:00.510Z INFO  [sms] sent otp to +919790123456
+2026-10-20T15:15:00.625Z INFO  [http] 10.20.4.12 GET /api/auth/me 200 109ms
+2026-10-20T15:16:00.680Z INFO  [http] 10.20.4.12 GET /static/drivers/suresh.jpg 200 22ms
+2026-10-20T15:17:00.538Z WARN  [auth] login failed user=rahul.iyer@outlook.com reason=bad_password
+2026-10-20T15:18:00.138Z INFO  [http] 106.51.231.75 GET /api/rides/places 200 50ms
+2026-10-20T15:19:00.137Z INFO  [http] 117.193.91.213 GET /api/feedback/search?q=cancel 200 86ms
+2026-10-20T15:20:00.882Z INFO  [auth] login ok user=vikram.s@gmail.com sid=1d28e4fc2c79f2d6ea334374765a0f7073d11c6205cb488f
+2026-10-20T15:21:00.330Z INFO  [http] 49.205.247.13 GET /api/feedback/search?q=cancel 200 22ms
+2026-10-20T15:22:00.468Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-20T15:23:00.983Z INFO  [http] 117.193.96.37 GET /static/drivers/suresh.jpg 200 15ms
+2026-10-20T15:24:00.800Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=fe783bb15eed31f1f69c5dfb76bf016f8d63fd2cd5388da1
+2026-10-20T15:25:00.262Z INFO  [http] 117.193.45.47 GET /static/drivers/suresh.jpg 200 112ms
+2026-10-20T15:26:00.180Z INFO  [http] 106.51.26.198 GET /api/feedback/search?q=cancel 200 5ms
+2026-10-20T15:27:00.051Z INFO  [sms] sent otp to +919830055667
+2026-10-20T15:28:00.265Z DEBUG [db] pool acquired conn_id=38 wait=0ms
+2026-10-20T15:29:00.723Z WARN  [auth] login failed user=ananya.das@yahoo.in reason=bad_password
+2026-10-20T15:30:00.076Z INFO  [auth] login ok user=priya.n@gmail.com sid=baaaebcd318c385273fc3aea9a09fd99ea3d320013a4a018
+2026-10-20T15:31:00.882Z WARN  [auth] login failed user=priya.n@gmail.com reason=bad_password
+2026-10-20T15:32:00.628Z INFO  [http] 10.20.4.12 GET /static/drivers/suresh.jpg 200 23ms
+2026-10-20T15:33:00.085Z INFO  [sms] sent otp to +919790123456
+2026-10-20T15:34:00.210Z INFO  [http] 106.51.218.33 GET /api/auth/me 200 65ms
+2026-10-20T15:35:00.150Z INFO  [http] 49.205.215.201 GET /static/drivers/suresh.jpg 200 89ms
+2026-10-20T15:36:00.892Z INFO  [http] 117.193.239.253 GET /api/rides/estimate 200 44ms
+2026-10-20T15:37:00.358Z INFO  [auth] login ok user=priya.n@gmail.com sid=c66cd869e3b943d8cff2a564fe3dedf627beef769a9f3346
+2026-10-20T15:38:00.958Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=912993dd56657551e27700547b4fe49afb91ce75006405f4
+2026-10-20T15:39:00.584Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-20T15:40:00.724Z INFO  [http] 10.20.4.12 GET /api/rides 200 98ms
+2026-10-20T15:41:00.036Z INFO  [ride] booked ride_id=1581 fare=520.00 method=card
+2026-10-20T15:42:00.336Z INFO  [http] 10.20.4.12 GET /api/feedback/search?q=cancel 200 27ms
+2026-10-20T15:43:00.342Z INFO  [http] 10.20.4.11 GET /api/rides 200 32ms
+2026-10-20T15:44:00.649Z DEBUG [db] pool acquired conn_id=10 wait=5ms
+2026-10-20T15:45:00.461Z WARN  [auth] login failed user=sneha.p@gmail.com reason=bad_password
+2026-10-20T15:46:00.757Z INFO  [auth] login ok user=rahul.iyer@outlook.com sid=bb4e4aed6353f7840451439a1b4e1752db35c2c02176ceec
+2026-10-20T15:47:00.199Z INFO  [auth] login ok user=priya.n@gmail.com sid=3324b5d5e3ae8f09a5ce04c37614291d7c91ecf6d3c0b14c
+2026-10-20T15:48:00.179Z INFO  [ride] booked ride_id=1588 fare=135.00 method=cash
+2026-10-20T15:49:00.428Z WARN  [auth] login failed user=sneha.p@gmail.com reason=bad_password
+2026-10-20T15:50:00.055Z INFO  [sms] sent otp to +919003344556
+2026-10-20T15:51:00.892Z INFO  [sms] sent otp to +919790123456
+2026-10-20T15:52:00.176Z INFO  [http] 117.193.125.145 GET /api/feedback/search?q=cancel 200 59ms
+2026-10-20T15:53:00.921Z INFO  [http] 117.193.24.90 GET /api/auth/me 200 84ms
+2026-10-20T15:54:00.299Z INFO  [http] 117.193.231.248 GET /api/rides/estimate 200 40ms
+2026-10-20T15:55:00.418Z INFO  [http] 106.51.1.181 GET /api/feedback/search?q=cancel 200 118ms
+2026-10-20T15:56:00.479Z DEBUG [auth] login payload {"username":"priya.n@gmail.com","password":"Chennai@123"}
+2026-10-20T15:57:00.007Z INFO  [http] 10.20.4.11 GET /api/rides/places 200 29ms
+2026-10-20T15:58:00.757Z INFO  [auth] login ok user=ananya.das@yahoo.in sid=c4c897402b74ba486f4779c52be64791d9e9bdb8c3ba3030
+2026-10-20T15:59:00.577Z INFO  [http] 106.51.125.204 GET /api/rides/places 200 54ms

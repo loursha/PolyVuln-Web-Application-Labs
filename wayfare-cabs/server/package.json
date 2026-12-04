@@ -1,0 +1,19 @@
+{
+  "name": "wayfare-rider-api",
+  "version": "2.7.0",
+  "private": true,
+  "description": "Wayfare Cabs rider and dispatch API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "cookie-parser": "1.4.7",
+    "express": "4.22.3",
+    "express-rate-limit": "8.7.5",
+    "helmet": "8.3.0",
+    "mysql2": "3.24.6",
+    "serve-index": "1.9.2"
+  }
+}
